@@ -1,0 +1,127 @@
+================================================================================
+TEMPORAL FEATURES: CREATION AND VALIDATION
+================================================================================
+
+Cutoff dates by population:
+population
+Shared       2017-01-31
+Train_Only   2017-01-31
+Val_Only     2017-02-28
+Name: cutoff_date, dtype: datetime64[ns]
+
+================================================================================
+Converting date columns to datetime...
+
+================================================================================
+FEATURE 1: LIFETIME TENURE
+================================================================================
+
+Lifetime Tenure Distribution:
+  Mean: 1227.8 days
+  Median: 963.0 days
+  Min: -58.0 days
+  Max: 4722.0 days
+  Q25: 380.0 days
+  Q75: 1804.0 days
+
+  Users with negative tenure: 7
+  ⚠️ WARNING: Negative tenure detected (registration after cutoff - DATA LEAKAGE)
+
+  Users with >15 years tenure: 0 (0.00%)
+
+Lifetime Tenure by Population:
+                   mean     50%   min     max
+population                                   
+Shared      1261.602364  1012.0 -58.0  4694.0
+Train_Only  1158.269010   885.0 -49.0  4694.0
+Val_Only     905.585853   523.0 -55.0  4722.0
+
+================================================================================
+FEATURE 2: RECENCY (Days Since Last Transaction)
+================================================================================
+
+Recency Distribution:
+  Mean: 18.9 days
+  Median: 14.0 days
+  Min: 0.0 days
+  Max: 760.0 days
+  Q25: 5.0 days
+  Q75: 23.0 days
+
+  Users with negative recency: 0
+  ✓ No negative recency (validation passed)
+
+  Users where recency > tenure: 9
+  ⚠️ WARNING: Recency exceeds tenure (transaction before registration - DATA ERROR)
+
+Recency by Population:
+                 mean   50%  min    max
+population                             
+Shared      14.217641  13.0  0.0  759.0
+Train_Only  55.333524  18.0  0.0  760.0
+Val_Only    12.590875  13.0  0.0   27.0
+
+================================================================================
+FEATURE 3: DAYS TO EXPIRATION (Contract Remaining)
+================================================================================
+
+Days to Expiration Distribution:
+  Mean: 21.3 days
+  Median: 18.0 days
+  Min: -17197.0 days
+  Max: 2389.0 days
+  Q25: 9.0 days
+  Q75: 26.0 days
+
+  Expired contracts (negative): 630 (0.06%)
+  Active contracts (positive): 1,051,097 (99.94%)
+
+  Contracts expiring >2000 days in future: 6 (0.00%)
+
+Days to Expiration by Population:
+                 mean   50%      min     max
+population                                  
+Shared      20.653032  18.0   -729.0  2389.0
+Train_Only  24.694832  13.0 -17197.0  2168.0
+Val_Only    23.545039  17.0      0.0  2113.0
+
+================================================================================
+FEATURE 4: EXPIRY-TRANSACTION INTERVAL (Payment Timing)
+================================================================================
+
+Expiry-Transaction Interval Distribution:
+  Mean: 40.2 days
+  Median: 31.0 days
+  Min: -17197.0 days
+  Max: 2575.0 days
+  Q25: 30.0 days
+  Q75: 31.0 days
+
+  Prepaid (>30 days buffer): 668,236 (63.54%)
+  Just-in-time (0-30 days): 383,449 (36.46%)
+  Overdue (negative): 42 (0.00%)
+
+Expiry-Transaction Interval by Population:
+                 mean   50%      min     max
+population                                  
+Shared      34.870673  31.0     -2.0  2399.0
+Train_Only  80.028356  31.0 -17197.0  2575.0
+Val_Only    36.135915  30.0      2.0  2126.0
+
+================================================================================
+VALIDATION SUMMARY
+================================================================================
+  ✗ FAIL: lifetime_tenure_days >= 0
+  ✓ PASS: days_since_last_transaction >= 0
+  ✗ FAIL: recency <= tenure
+
+================================================================================
+TEMPORAL FEATURES CREATED
+================================================================================
+✓ lifetime_tenure_days (primary tenure metric)
+✓ days_since_last_transaction (recency/engagement)
+✓ days_to_expiration (contract urgency)
+✓ expiry_transact_interval (payment timing behavior)
+
+Ready for analysis via utils.py
+================================================================================

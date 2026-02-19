@@ -1,0 +1,206 @@
+{
+  "feature_name": "expiration_group",
+  "feature_type": "categorical",
+  "by_population": {
+    "Shared": {
+      "type": "categorical",
+      "n_valid": 764183,
+      "n_total": 764183,
+      "sample_stability": {
+        "n_total": 764183,
+        "n_churners": 9875,
+        "n_non_churners": 754308,
+        "is_stable": true,
+        "stability_flags": {
+          "sufficient_sample": true,
+          "sufficient_events": true
+        }
+      },
+      "descriptive_stats": {
+        "n_unique": 5,
+        "top_categories": {
+          "0-30d": 681477,
+          "30-60d": 67747,
+          "90d+": 6131,
+          "expired": 5828,
+          "60-90d": 3000
+        },
+        "missing_count": 0,
+        "missing_pct": 0.0
+      },
+      "association": {
+        "chi_squared": 435.83355566865697,
+        "p_value": 5.01446864080493e-93,
+        "cramers_v": 0.023881502458211655,
+        "strength": "weak"
+      },
+      "churn_by_category_top10": {
+        "0-30d": {
+          "churn_rate": 0.0121,
+          "count": 681477,
+          "churners": 8232,
+          "is_stable": true
+        },
+        "30-60d": {
+          "churn_rate": 0.0211,
+          "count": 67747,
+          "churners": 1432,
+          "is_stable": true
+        },
+        "90d+": {
+          "churn_rate": 0.0181,
+          "count": 6131,
+          "churners": 111,
+          "is_stable": true
+        },
+        "expired": {
+          "churn_rate": 0.007,
+          "count": 5828,
+          "churners": 41,
+          "is_stable": false
+        },
+        "60-90d": {
+          "churn_rate": 0.0197,
+          "count": 3000,
+          "churners": 59,
+          "is_stable": true
+        }
+      }
+    },
+    "Train_Only": {
+      "type": "categorical",
+      "n_valid": 111257,
+      "n_total": 111257,
+      "sample_stability": {
+        "n_total": 111257,
+        "n_churners": 47330,
+        "n_non_churners": 63927,
+        "is_stable": true,
+        "stability_flags": {
+          "sufficient_sample": true,
+          "sufficient_events": true
+        }
+      },
+      "descriptive_stats": {
+        "n_unique": 5,
+        "top_categories": {
+          "0-30d": 99928,
+          "30-60d": 5721,
+          "90d+": 4071,
+          "expired": 774,
+          "60-90d": 763
+        },
+        "missing_count": 0,
+        "missing_pct": 0.0
+      },
+      "association": {
+        "chi_squared": 5572.867983099786,
+        "p_value": 0.0,
+        "cramers_v": 0.2238080508396072,
+        "strength": "moderate"
+      },
+      "churn_by_category_top10": {
+        "0-30d": {
+          "churn_rate": 0.4015,
+          "count": 99928,
+          "churners": 40125,
+          "is_stable": true
+        },
+        "30-60d": {
+          "churn_rate": 0.4017,
+          "count": 5721,
+          "churners": 2298,
+          "is_stable": true
+        },
+        "90d+": {
+          "churn_rate": 0.956,
+          "count": 4071,
+          "churners": 3892,
+          "is_stable": true
+        },
+        "expired": {
+          "churn_rate": 0.447,
+          "count": 774,
+          "churners": 346,
+          "is_stable": false
+        },
+        "60-90d": {
+          "churn_rate": 0.8768,
+          "count": 763,
+          "churners": 669,
+          "is_stable": false
+        }
+      }
+    },
+    "Val_Only": {
+      "type": "categorical",
+      "n_valid": 56153,
+      "n_total": 56153,
+      "sample_stability": {
+        "n_total": 56153,
+        "n_churners": 13206,
+        "n_non_churners": 42947,
+        "is_stable": true,
+        "stability_flags": {
+          "sufficient_sample": true,
+          "sufficient_events": true
+        }
+      },
+      "descriptive_stats": {
+        "n_unique": 5,
+        "top_categories": {
+          "0-30d": 47034,
+          "30-60d": 5443,
+          "60-90d": 2630,
+          "90d+": 996,
+          "expired": 50
+        },
+        "missing_count": 0,
+        "missing_pct": 0.0
+      },
+      "association": {
+        "chi_squared": 3790.879536573909,
+        "p_value": 0.0,
+        "cramers_v": 0.2598265400925007,
+        "strength": "moderate"
+      },
+      "churn_by_category_top10": {
+        "0-30d": {
+          "churn_rate": 0.2375,
+          "count": 47034,
+          "churners": 11169,
+          "is_stable": true
+        },
+        "30-60d": {
+          "churn_rate": 0.1472,
+          "count": 5443,
+          "churners": 801,
+          "is_stable": true
+        },
+        "60-90d": {
+          "churn_rate": 0.0897,
+          "count": 2630,
+          "churners": 236,
+          "is_stable": true
+        },
+        "90d+": {
+          "churn_rate": 1.0,
+          "count": 996,
+          "churners": 996,
+          "is_stable": false
+        },
+        "expired": {
+          "churn_rate": 0.08,
+          "count": 50,
+          "churners": 4,
+          "is_stable": false
+        }
+      }
+    }
+  },
+  "population_comparison": {
+    "chi_squared": 23003.512072263624,
+    "p_value": 0.0,
+    "significant": true
+  }
+}

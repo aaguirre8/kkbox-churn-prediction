@@ -1,0 +1,30 @@
+# KKBOX Churn Prediction - Configuration File
+# Centralized parameters for data exploration, ML training, and analysis
+
+# Project Settings
+project:
+  name: "kkbox-churn-prediction"
+  version: "1.0.0"
+  random_seed: 42
+
+# Data Paths
+data:
+  raw_data_dir: "data"
+  train_labels: "train_labels.csv"
+  train_labels_v2: "train_labels_v2.csv"
+  members: "members_v3.csv"
+  transactions: "transactions.csv"
+  transactions_v2: "transactions_v2.csv"
+  features_train: "features_train.parquet"
+  features_validate: "features_validate.parquet"
+
+# Artifacts Paths
+artifacts:
+  base_dir: "artifacts"
+  reports_dir: "reports"
+  population_analysis_dir: "population_analysis"
+# Feature Engineering Parameters
+parameters:
+  train_cutoff_date: "2017-01-31"
+  validation_cutoff_date: "2017-02-28"
+

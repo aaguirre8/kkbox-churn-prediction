@@ -1,0 +1,857 @@
+
+================================================================================
+ANALYZING 10 FEATURES
+Populations: Shared, Train_Only, Val_Only
+================================================================================
+
+================================================================================
+FEATURE: PAYMENT_METHOD_ID_FIRST
+================================================================================
+Type: categorical
+
+Shared (N=868,533, Valid=868,533)
+------------------------------------------------------------
+Sample Stability: ✓ STABLE
+  Total: 868,533 | Churners: 10,931
+
+Descriptive Statistics:
+  Unique values: 33
+  Missing: 0 (0.00%)
+
+Association with Churn:
+  Chi-squared: 12434.26 (***)
+  Cramér's V:  0.1197 [moderate]
+
+Churn Rate by Category (Top 10):
+  Category          Churn Rate          N   Stable
+  --------------- ------------ ---------- --------
+  41                    0.73%    523,468        ✓
+  40                    1.52%     71,084        ✓
+  39                    1.96%     62,210        ✓
+  36                    2.90%     53,223        ✓
+  37                    0.34%     36,112        ✓
+  38                    6.69%     33,414        ✓
+  34                    0.04%     28,542        ⚠
+  33                    0.19%     13,980        ⚠
+  30                    2.04%     13,733        ✓
+  29                    3.19%     11,782        ✓
+
+Train_Only (N=122,303, Valid=122,303)
+------------------------------------------------------------
+Sample Stability: ✓ STABLE
+  Total: 122,303 | Churners: 51,879
+
+Descriptive Statistics:
+  Unique values: 31
+  Missing: 0 (0.00%)
+
+Association with Churn:
+  Chi-squared: 12528.08 (***)
+  Cramér's V:  0.3201 [strong]
+
+Churn Rate by Category (Top 10):
+  Category          Churn Rate          N   Stable
+  --------------- ------------ ---------- --------
+  41                   25.37%     46,561        ✓
+  38                   57.70%     29,338        ✓
+  36                   44.39%     14,074        ✓
+  32                   58.28%      7,702        ✓
+  40                   44.96%      4,882        ✓
+  29                   62.88%      4,011        ✓
+  39                   30.41%      3,459        ✓
+  37                   26.24%      2,454        ✓
+  30                   69.57%      2,396        ✓
+  35                   78.39%      1,536        ✓
+
+Val_Only (N=60,891, Valid=60,891)
+------------------------------------------------------------
+Sample Stability: ✓ STABLE
+  Total: 60,891 | Churners: 14,140
+
+Descriptive Statistics:
+  Unique values: 31
+  Missing: 0 (0.00%)
+
+Association with Churn:
+  Chi-squared: 12246.72 (***)
+  Cramér's V:  0.4485 [strong]
+
+Churn Rate by Category (Top 10):
+  Category          Churn Rate          N   Stable
+  --------------- ------------ ---------- --------
+  41                    3.18%     19,060        ✓
+  38                   43.09%     14,713        ✓
+  36                   32.36%      9,969        ✓
+  29                   33.89%      4,694        ✓
+  39                    4.47%      4,493        ✓
+  30                   32.30%      2,579        ✓
+  40                   11.99%      2,553        ✓
+  37                    5.94%        842        ⚠
+  28                   53.24%        479        ⚠
+  32                  100.00%        338        ⚠
+
+================================================================================
+CROSS-POPULATION COMPARISON
+================================================================================
+
+Feature Distribution vs Population:
+  Chi-squared: 218970.77 (***)
+  p-value: 0.0000e+00
+  Interpretation: Populations DIFFER significantly
+
+================================================================================
+FEATURE: PAYMENT_PLAN_DAYS_FIRST
+================================================================================
+Type: continuous
+
+Shared (N=868,533, Valid=868,533)
+------------------------------------------------------------
+Sample Stability: ✓ STABLE
+  Total: 868,533 | Churners: 10,931
+
+Descriptive Statistics:
+  Mean: 30.71 | Median: 30.00 | Std: 14.02
+  Range: [0.00, 450.00]
+  Missing: 0 (0.00%)
+
+Correlation with Churn:
+  Point-biserial r: +0.0184 (***) [weak]
+  Spearman r:       +0.0213 (***) [weak]
+
+By Churn Status:
+  Churners:     33.00
+  Non-churners: 30.69
+  Difference:   2.31
+
+Distribution Tests:
+  K-S statistic: 0.0158 (**)
+  t-statistic:   +17.1583 (***)
+
+Train_Only (N=122,303, Valid=122,303)
+------------------------------------------------------------
+Sample Stability: ✓ STABLE
+  Total: 122,303 | Churners: 51,879
+
+Descriptive Statistics:
+  Mean: 64.59 | Median: 30.00 | Std: 94.90
+  Range: [0.00, 450.00]
+  Missing: 0 (0.00%)
+
+Correlation with Churn:
+  Point-biserial r: +0.1203 (***) [moderate]
+  Spearman r:       +0.0832 (***) [weak]
+
+By Churn Status:
+  Churners:     77.88
+  Non-churners: 54.79
+  Difference:   23.09
+
+Distribution Tests:
+  K-S statistic: 0.0922 (***)
+  t-statistic:   +42.3625 (***)
+
+Val_Only (N=60,891, Valid=60,891)
+------------------------------------------------------------
+Sample Stability: ✓ STABLE
+  Total: 60,891 | Churners: 14,140
+
+Descriptive Statistics:
+  Mean: 32.61 | Median: 30.00 | Std: 27.42
+  Range: [1.00, 450.00]
+  Missing: 0 (0.00%)
+
+Correlation with Churn:
+  Point-biserial r: +0.1685 (***) [moderate]
+  Spearman r:       +0.1435 (***) [moderate]
+
+By Churn Status:
+  Churners:     41.01
+  Non-churners: 30.07
+  Difference:   10.94
+
+Distribution Tests:
+  K-S statistic: 0.0613 (***)
+  t-statistic:   +42.1776 (***)
+
+================================================================================
+CROSS-POPULATION COMPARISON
+================================================================================
+
+Distribution Differences (Kolmogorov-Smirnov Test):
+  Comparison                        KS Statistic      p-value    Sig
+  ------------------------------ --------------- ------------ ------
+  Shared_vs_Train_Only                    0.1585   0.0000e+00  *** ✓
+  Shared_vs_Val_Only                      0.0147   3.5079e-11  *** ✓
+  Train_Only_vs_Val_Only                  0.1505   0.0000e+00  *** ✓
+
+================================================================================
+FEATURE: PAYMENT_PLAN_DAYS_MEAN
+================================================================================
+Type: continuous
+
+Shared (N=868,533, Valid=868,533)
+------------------------------------------------------------
+Sample Stability: ✓ STABLE
+  Total: 868,533 | Churners: 10,931
+
+Descriptive Statistics:
+  Mean: 30.30 | Median: 30.00 | Std: 13.39
+  Range: [0.00, 450.00]
+  Missing: 0 (0.00%)
+
+Correlation with Churn:
+  Point-biserial r: +0.0183 (***) [weak]
+  Spearman r:       +0.0110 (***) [weak]
+
+By Churn Status:
+  Churners:     32.47
+  Non-churners: 30.27
+  Difference:   2.20
+
+Distribution Tests:
+  K-S statistic: 0.0539 (***)
+  t-statistic:   +17.0583 (***)
+
+Train_Only (N=122,303, Valid=122,303)
+------------------------------------------------------------
+Sample Stability: ✓ STABLE
+  Total: 122,303 | Churners: 51,879
+
+Descriptive Statistics:
+  Mean: 57.94 | Median: 30.00 | Std: 82.78
+  Range: [0.00, 450.00]
+  Missing: 0 (0.00%)
+
+Correlation with Churn:
+  Point-biserial r: +0.1082 (***) [moderate]
+  Spearman r:       +0.0696 (***) [weak]
+
+By Churn Status:
+  Churners:     68.37
+  Non-churners: 50.25
+  Difference:   18.12
+
+Distribution Tests:
+  K-S statistic: 0.1059 (***)
+  t-statistic:   +38.0492 (***)
+
+Val_Only (N=60,891, Valid=60,891)
+------------------------------------------------------------
+Sample Stability: ✓ STABLE
+  Total: 60,891 | Churners: 14,140
+
+Descriptive Statistics:
+  Mean: 32.70 | Median: 30.00 | Std: 26.81
+  Range: [1.00, 450.00]
+  Missing: 0 (0.00%)
+
+Correlation with Churn:
+  Point-biserial r: +0.1785 (***) [moderate]
+  Spearman r:       +0.1858 (***) [moderate]
+
+By Churn Status:
+  Churners:     41.40
+  Non-churners: 30.07
+  Difference:   11.33
+
+Distribution Tests:
+  K-S statistic: 0.0704 (***)
+  t-statistic:   +44.7579 (***)
+
+================================================================================
+CROSS-POPULATION COMPARISON
+================================================================================
+
+Distribution Differences (Kolmogorov-Smirnov Test):
+  Comparison                        KS Statistic      p-value    Sig
+  ------------------------------ --------------- ------------ ------
+  Shared_vs_Train_Only                    0.1900   0.0000e+00  *** ✓
+  Shared_vs_Val_Only                      0.3413   0.0000e+00  *** ✓
+  Train_Only_vs_Val_Only                  0.2680   0.0000e+00  *** ✓
+
+================================================================================
+FEATURE: PLAN_LIST_PRICE_FIRST
+================================================================================
+Type: continuous
+
+Shared (N=868,533, Valid=868,533)
+------------------------------------------------------------
+Sample Stability: ✓ STABLE
+  Total: 868,533 | Churners: 10,931
+
+Descriptive Statistics:
+  Mean: 131.97 | Median: 149.00 | Std: 66.26
+  Range: [0.00, 2000.00]
+  Missing: 0 (0.00%)
+
+Correlation with Churn:
+  Point-biserial r: +0.0398 (***) [weak]
+  Spearman r:       +0.0569 (***) [weak]
+
+By Churn Status:
+  Churners:     155.30
+  Non-churners: 131.67
+  Difference:   23.63
+
+Distribution Tests:
+  K-S statistic: 0.2188 (***)
+  t-statistic:   +37.0769 (***)
+
+Train_Only (N=122,303, Valid=122,303)
+------------------------------------------------------------
+Sample Stability: ✓ STABLE
+  Total: 122,303 | Churners: 51,879
+
+Descriptive Statistics:
+  Mean: 280.03 | Median: 149.00 | Std: 402.57
+  Range: [0.00, 2000.00]
+  Missing: 0 (0.00%)
+
+Correlation with Churn:
+  Point-biserial r: +0.1274 (***) [moderate]
+  Spearman r:       +0.2000 (***) [moderate]
+
+By Churn Status:
+  Churners:     339.80
+  Non-churners: 235.99
+  Difference:   103.80
+
+Distribution Tests:
+  K-S statistic: 0.1975 (***)
+  t-statistic:   +44.9320 (***)
+
+Val_Only (N=60,891, Valid=60,891)
+------------------------------------------------------------
+Sample Stability: ✓ STABLE
+  Total: 60,891 | Churners: 14,140
+
+Descriptive Statistics:
+  Mean: 151.29 | Median: 149.00 | Std: 114.17
+  Range: [0.00, 1788.00]
+  Missing: 0 (0.00%)
+
+Correlation with Churn:
+  Point-biserial r: +0.2139 (***) [moderate]
+  Spearman r:       +0.2813 (***) [moderate]
+
+By Churn Status:
+  Churners:     195.70
+  Non-churners: 137.86
+  Difference:   57.84
+
+Distribution Tests:
+  K-S statistic: 0.3101 (***)
+  t-statistic:   +54.0342 (***)
+
+================================================================================
+CROSS-POPULATION COMPARISON
+================================================================================
+
+Distribution Differences (Kolmogorov-Smirnov Test):
+  Comparison                        KS Statistic      p-value    Sig
+  ------------------------------ --------------- ------------ ------
+  Shared_vs_Train_Only                    0.2346   0.0000e+00  *** ✓
+  Shared_vs_Val_Only                      0.3438   0.0000e+00  *** ✓
+  Train_Only_vs_Val_Only                  0.2034   0.0000e+00  *** ✓
+
+================================================================================
+FEATURE: PLAN_LIST_PRICE_MEAN
+================================================================================
+Type: continuous
+
+Shared (N=868,533, Valid=868,533)
+------------------------------------------------------------
+Sample Stability: ✓ STABLE
+  Total: 868,533 | Churners: 10,931
+
+Descriptive Statistics:
+  Mean: 130.26 | Median: 129.00 | Std: 63.02
+  Range: [0.00, 2000.00]
+  Missing: 0 (0.00%)
+
+Correlation with Churn:
+  Point-biserial r: +0.0365 (***) [weak]
+  Spearman r:       +0.0593 (***) [weak]
+
+By Churn Status:
+  Churners:     150.65
+  Non-churners: 130.00
+  Difference:   20.65
+
+Distribution Tests:
+  K-S statistic: 0.2414 (***)
+  t-statistic:   +34.0612 (***)
+
+Train_Only (N=122,303, Valid=122,303)
+------------------------------------------------------------
+Sample Stability: ✓ STABLE
+  Total: 122,303 | Churners: 51,879
+
+Descriptive Statistics:
+  Mean: 251.93 | Median: 143.04 | Std: 350.85
+  Range: [0.00, 2000.00]
+  Missing: 0 (0.00%)
+
+Correlation with Churn:
+  Point-biserial r: +0.1162 (***) [moderate]
+  Spearman r:       +0.1959 (***) [moderate]
+
+By Churn Status:
+  Churners:     299.43
+  Non-churners: 216.94
+  Difference:   82.50
+
+Distribution Tests:
+  K-S statistic: 0.2170 (***)
+  t-statistic:   +40.9168 (***)
+
+Val_Only (N=60,891, Valid=60,891)
+------------------------------------------------------------
+Sample Stability: ✓ STABLE
+  Total: 60,891 | Churners: 14,140
+
+Descriptive Statistics:
+  Mean: 151.74 | Median: 149.00 | Std: 112.35
+  Range: [0.00, 1788.00]
+  Missing: 0 (0.00%)
+
+Correlation with Churn:
+  Point-biserial r: +0.2249 (***) [moderate]
+  Spearman r:       +0.2913 (***) [moderate]
+
+By Churn Status:
+  Churners:     197.68
+  Non-churners: 137.85
+  Difference:   59.83
+
+Distribution Tests:
+  K-S statistic: 0.3162 (***)
+  t-statistic:   +56.9494 (***)
+
+================================================================================
+CROSS-POPULATION COMPARISON
+================================================================================
+
+Distribution Differences (Kolmogorov-Smirnov Test):
+  Comparison                        KS Statistic      p-value    Sig
+  ------------------------------ --------------- ------------ ------
+  Shared_vs_Train_Only                    0.2392   0.0000e+00  *** ✓
+  Shared_vs_Val_Only                      0.4541   0.0000e+00  *** ✓
+  Train_Only_vs_Val_Only                  0.2169   0.0000e+00  *** ✓
+
+================================================================================
+FEATURE: PLAN_LIST_PRICE_SUM
+================================================================================
+Type: continuous
+
+Shared (N=868,533, Valid=868,533)
+------------------------------------------------------------
+Sample Stability: ✓ STABLE
+  Total: 868,533 | Churners: 10,931
+
+Descriptive Statistics:
+  Mean: 2036.72 | Median: 1881.00 | Std: 1180.26
+  Range: [0.00, 12826.00]
+  Missing: 0 (0.00%)
+
+Correlation with Churn:
+  Point-biserial r: -0.0095 (***) [weak]
+  Spearman r:       -0.0102 (***) [weak]
+
+By Churn Status:
+  Churners:     1937.69
+  Non-churners: 2037.98
+  Difference:   100.29
+
+Distribution Tests:
+  K-S statistic: 0.0835 (***)
+  t-statistic:   -8.8285 (***)
+
+Train_Only (N=122,303, Valid=122,303)
+------------------------------------------------------------
+Sample Stability: ✓ STABLE
+  Total: 122,303 | Churners: 51,879
+
+Descriptive Statistics:
+  Mean: 1823.99 | Median: 1683.00 | Std: 1170.90
+  Range: [0.00, 16800.00]
+  Missing: 0 (0.00%)
+
+Correlation with Churn:
+  Point-biserial r: -0.0678 (***) [weak]
+  Spearman r:       -0.0830 (***) [weak]
+
+By Churn Status:
+  Churners:     1731.53
+  Non-churners: 1892.10
+  Difference:   160.57
+
+Distribution Tests:
+  K-S statistic: 0.0938 (***)
+  t-statistic:   -23.7561 (***)
+
+Val_Only (N=60,891, Valid=60,891)
+------------------------------------------------------------
+Sample Stability: ✓ STABLE
+  Total: 60,891 | Churners: 14,140
+
+Descriptive Statistics:
+  Mean: 161.08 | Median: 149.00 | Std: 147.35
+  Range: [0.00, 9536.00]
+  Missing: 0 (0.00%)
+
+Correlation with Churn:
+  Point-biserial r: +0.2279 (***) [moderate]
+  Spearman r:       +0.2929 (***) [moderate]
+
+By Churn Status:
+  Churners:     222.14
+  Non-churners: 142.61
+  Difference:   79.54
+
+Distribution Tests:
+  K-S statistic: 0.3143 (***)
+  t-statistic:   +57.7634 (***)
+
+================================================================================
+CROSS-POPULATION COMPARISON
+================================================================================
+
+Distribution Differences (Kolmogorov-Smirnov Test):
+  Comparison                        KS Statistic      p-value    Sig
+  ------------------------------ --------------- ------------ ------
+  Shared_vs_Train_Only                    0.1007   0.0000e+00  *** ✓
+  Shared_vs_Val_Only                      0.9235   0.0000e+00  *** ✓
+  Train_Only_vs_Val_Only                  0.8808   0.0000e+00  *** ✓
+
+================================================================================
+FEATURE: ACTUAL_AMOUNT_PAID_FIRST
+================================================================================
+Type: continuous
+
+Shared (N=868,533, Valid=868,533)
+------------------------------------------------------------
+Sample Stability: ✓ STABLE
+  Total: 868,533 | Churners: 10,931
+
+Descriptive Statistics:
+  Mean: 131.70 | Median: 149.00 | Std: 66.48
+  Range: [0.00, 2000.00]
+  Missing: 0 (0.00%)
+
+Correlation with Churn:
+  Point-biserial r: +0.0380 (***) [weak]
+  Spearman r:       +0.0549 (***) [weak]
+
+By Churn Status:
+  Churners:     154.06
+  Non-churners: 131.41
+  Difference:   22.64
+
+Distribution Tests:
+  K-S statistic: 0.2138 (***)
+  t-statistic:   +35.4079 (***)
+
+Train_Only (N=122,303, Valid=122,303)
+------------------------------------------------------------
+Sample Stability: ✓ STABLE
+  Total: 122,303 | Churners: 51,879
+
+Descriptive Statistics:
+  Mean: 278.97 | Median: 149.00 | Std: 403.14
+  Range: [0.00, 2000.00]
+  Missing: 0 (0.00%)
+
+Correlation with Churn:
+  Point-biserial r: +0.1253 (***) [moderate]
+  Spearman r:       +0.1881 (***) [moderate]
+
+By Churn Status:
+  Churners:     337.84
+  Non-churners: 235.60
+  Difference:   102.24
+
+Distribution Tests:
+  K-S statistic: 0.1873 (***)
+  t-statistic:   +44.1799 (***)
+
+Val_Only (N=60,891, Valid=60,891)
+------------------------------------------------------------
+Sample Stability: ✓ STABLE
+  Total: 60,891 | Churners: 14,140
+
+Descriptive Statistics:
+  Mean: 148.53 | Median: 149.00 | Std: 115.96
+  Range: [0.00, 1788.00]
+  Missing: 0 (0.00%)
+
+Correlation with Churn:
+  Point-biserial r: +0.1969 (***) [moderate]
+  Spearman r:       +0.2523 (***) [moderate]
+
+By Churn Status:
+  Churners:     190.04
+  Non-churners: 135.97
+  Difference:   54.07
+
+Distribution Tests:
+  K-S statistic: 0.2858 (***)
+  t-statistic:   +49.5494 (***)
+
+================================================================================
+CROSS-POPULATION COMPARISON
+================================================================================
+
+Distribution Differences (Kolmogorov-Smirnov Test):
+  Comparison                        KS Statistic      p-value    Sig
+  ------------------------------ --------------- ------------ ------
+  Shared_vs_Train_Only                    0.2345   0.0000e+00  *** ✓
+  Shared_vs_Val_Only                      0.3267   0.0000e+00  *** ✓
+  Train_Only_vs_Val_Only                  0.1914   0.0000e+00  *** ✓
+
+================================================================================
+FEATURE: ACTUAL_AMOUNT_PAID_MEAN
+================================================================================
+Type: continuous
+
+Shared (N=868,533, Valid=868,533)
+------------------------------------------------------------
+Sample Stability: ✓ STABLE
+  Total: 868,533 | Churners: 10,931
+
+Descriptive Statistics:
+  Mean: 133.57 | Median: 138.20 | Std: 63.82
+  Range: [0.00, 2000.00]
+  Missing: 0 (0.00%)
+
+Correlation with Churn:
+  Point-biserial r: +0.0308 (***) [weak]
+  Spearman r:       +0.0481 (***) [weak]
+
+By Churn Status:
+  Churners:     150.99
+  Non-churners: 133.35
+  Difference:   17.64
+
+Distribution Tests:
+  K-S statistic: 0.1731 (***)
+  t-statistic:   +28.7344 (***)
+
+Train_Only (N=122,303, Valid=122,303)
+------------------------------------------------------------
+Sample Stability: ✓ STABLE
+  Total: 122,303 | Churners: 51,879
+
+Descriptive Statistics:
+  Mean: 253.19 | Median: 149.00 | Std: 351.55
+  Range: [0.00, 2000.00]
+  Missing: 0 (0.00%)
+
+Correlation with Churn:
+  Point-biserial r: +0.1135 (***) [moderate]
+  Spearman r:       +0.1693 (***) [moderate]
+
+By Churn Status:
+  Churners:     299.67
+  Non-churners: 218.95
+  Difference:   80.72
+
+Distribution Tests:
+  K-S statistic: 0.1571 (***)
+  t-statistic:   +39.9446 (***)
+
+Val_Only (N=60,891, Valid=60,891)
+------------------------------------------------------------
+Sample Stability: ✓ STABLE
+  Total: 60,891 | Churners: 14,140
+
+Descriptive Statistics:
+  Mean: 148.89 | Median: 149.00 | Std: 114.18
+  Range: [0.00, 1788.00]
+  Missing: 0 (0.00%)
+
+Correlation with Churn:
+  Point-biserial r: +0.2061 (***) [moderate]
+  Spearman r:       +0.2573 (***) [moderate]
+
+By Churn Status:
+  Churners:     191.69
+  Non-churners: 135.95
+  Difference:   55.74
+
+Distribution Tests:
+  K-S statistic: 0.2865 (***)
+  t-statistic:   +51.9762 (***)
+
+================================================================================
+CROSS-POPULATION COMPARISON
+================================================================================
+
+Distribution Differences (Kolmogorov-Smirnov Test):
+  Comparison                        KS Statistic      p-value    Sig
+  ------------------------------ --------------- ------------ ------
+  Shared_vs_Train_Only                    0.2398   0.0000e+00  *** ✓
+  Shared_vs_Val_Only                      0.2685   0.0000e+00  *** ✓
+  Train_Only_vs_Val_Only                  0.1852   0.0000e+00  *** ✓
+
+================================================================================
+FEATURE: ACTUAL_AMOUNT_PAID_SUM
+================================================================================
+Type: continuous
+
+Shared (N=868,533, Valid=868,533)
+------------------------------------------------------------
+Sample Stability: ✓ STABLE
+  Total: 868,533 | Churners: 10,931
+
+Descriptive Statistics:
+  Mean: 2116.03 | Median: 1881.00 | Std: 1241.47
+  Range: [0.00, 12826.00]
+  Missing: 0 (0.00%)
+
+Correlation with Churn:
+  Point-biserial r: -0.0136 (***) [weak]
+  Spearman r:       -0.0144 (***) [weak]
+
+By Churn Status:
+  Churners:     1966.83
+  Non-churners: 2117.93
+  Difference:   151.09
+
+Distribution Tests:
+  K-S statistic: 0.0996 (***)
+  t-statistic:   -12.6454 (***)
+
+Train_Only (N=122,303, Valid=122,303)
+------------------------------------------------------------
+Sample Stability: ✓ STABLE
+  Total: 122,303 | Churners: 51,879
+
+Descriptive Statistics:
+  Mean: 1858.58 | Median: 1683.00 | Std: 1210.88
+  Range: [0.00, 16800.00]
+  Missing: 0 (0.00%)
+
+Correlation with Churn:
+  Point-biserial r: -0.0704 (***) [weak]
+  Spearman r:       -0.0845 (***) [weak]
+
+By Churn Status:
+  Churners:     1759.27
+  Non-churners: 1931.75
+  Difference:   172.47
+
+Distribution Tests:
+  K-S statistic: 0.0922 (***)
+  t-statistic:   -24.6795 (***)
+
+Val_Only (N=60,891, Valid=60,891)
+------------------------------------------------------------
+Sample Stability: ✓ STABLE
+  Total: 60,891 | Churners: 14,140
+
+Descriptive Statistics:
+  Mean: 157.94 | Median: 149.00 | Std: 148.53
+  Range: [0.00, 9536.00]
+  Missing: 0 (0.00%)
+
+Correlation with Churn:
+  Point-biserial r: +0.2130 (***) [moderate]
+  Spearman r:       +0.2611 (***) [moderate]
+
+By Churn Status:
+  Churners:     215.47
+  Non-churners: 140.54
+  Difference:   74.92
+
+Distribution Tests:
+  K-S statistic: 0.2895 (***)
+  t-statistic:   +53.7926 (***)
+
+================================================================================
+CROSS-POPULATION COMPARISON
+================================================================================
+
+Distribution Differences (Kolmogorov-Smirnov Test):
+  Comparison                        KS Statistic      p-value    Sig
+  ------------------------------ --------------- ------------ ------
+  Shared_vs_Train_Only                    0.1363   0.0000e+00  *** ✓
+  Shared_vs_Val_Only                      0.9247   0.0000e+00  *** ✓
+  Train_Only_vs_Val_Only                  0.8823   0.0000e+00  *** ✓
+
+================================================================================
+FEATURE: IS_AUTO_RENEW_FIRST
+================================================================================
+Type: binary
+
+Shared (N=868,533, Valid=868,533)
+------------------------------------------------------------
+Sample Stability: ✓ STABLE
+  Total: 868,533 | Churners: 10,931
+
+Descriptive Statistics:
+  Value 0: 810,189 (9328.25%)
+  Value 1: 58,344 (671.75%)
+  Missing: 0 (0.00%)
+
+Association with Churn:
+  Chi-squared:    15293.91 (***)
+  Phi coefficient: 0.1327 [moderate]
+  Odds ratio:     8.3587
+
+Churn Rate by Value:
+  Value      Churn Rate          N   Stable
+  -------- ------------ ---------- --------
+  0              6.77%     58,344        ✓
+  1              0.86%    810,189        ✓
+
+Train_Only (N=122,303, Valid=122,303)
+------------------------------------------------------------
+Sample Stability: ✓ STABLE
+  Total: 122,303 | Churners: 51,879
+
+Descriptive Statistics:
+  Value 0: 68,897 (5633.30%)
+  Value 1: 53,406 (4366.70%)
+  Missing: 0 (0.00%)
+
+Association with Churn:
+  Chi-squared:    11791.52 (***)
+  Phi coefficient: 0.3105 [strong]
+  Odds ratio:     3.6660
+
+Churn Rate by Value:
+  Value      Churn Rate          N   Stable
+  -------- ------------ ---------- --------
+  0             59.85%     53,406        ✓
+  1             28.91%     68,897        ✓
+
+Val_Only (N=60,891, Valid=60,891)
+------------------------------------------------------------
+Sample Stability: ✓ STABLE
+  Total: 60,891 | Churners: 14,140
+
+Descriptive Statistics:
+  Value 0: 34,866 (5725.97%)
+  Value 1: 26,025 (4274.03%)
+  Missing: 0 (0.00%)
+
+Association with Churn:
+  Chi-squared:    11606.06 (***)
+  Phi coefficient: 0.4366 [strong]
+  Odds ratio:     10.2166
+
+Churn Rate by Value:
+  Value      Churn Rate          N   Stable
+  -------- ------------ ---------- --------
+  0             44.56%     26,025        ✓
+  1              7.29%     34,866        ✓
+
+================================================================================
+CROSS-POPULATION COMPARISON
+================================================================================
+
+Feature Distribution vs Population:
+  Chi-squared: 178453.87 (***)
+  p-value: 0.0000e+00
+  Interpretation: Populations DIFFER significantly

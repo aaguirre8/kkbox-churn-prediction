@@ -1,0 +1,290 @@
+{
+  "feature_name": "tenure_group",
+  "feature_type": "categorical",
+  "by_population": {
+    "Shared": {
+      "type": "categorical",
+      "n_valid": 764183,
+      "n_total": 764183,
+      "sample_stability": {
+        "n_total": 764183,
+        "n_churners": 9875,
+        "n_non_churners": 754308,
+        "is_stable": true,
+        "stability_flags": {
+          "sufficient_sample": true,
+          "sufficient_events": true
+        }
+      },
+      "descriptive_stats": {
+        "n_unique": 9,
+        "top_categories": {
+          "3-5yr": 168593,
+          "1-2yr": 157447,
+          "5-10yr": 152708,
+          "6-12mo": 91584,
+          "2-3yr": 75073,
+          "10yr+": 39963,
+          "3-6mo": 39004,
+          "1-3mo": 26948,
+          "0-1mo": 12863
+        },
+        "missing_count": 0,
+        "missing_pct": 0.0
+      },
+      "association": {
+        "chi_squared": 264.68445792510465,
+        "p_value": 1.322287089549896e-52,
+        "cramers_v": 0.018610821092180287,
+        "strength": "weak"
+      },
+      "churn_by_category_top10": {
+        "3-5yr": {
+          "churn_rate": 0.0125,
+          "count": 168593,
+          "churners": 2115,
+          "is_stable": true
+        },
+        "1-2yr": {
+          "churn_rate": 0.0125,
+          "count": 157447,
+          "churners": 1964,
+          "is_stable": true
+        },
+        "5-10yr": {
+          "churn_rate": 0.0111,
+          "count": 152708,
+          "churners": 1700,
+          "is_stable": true
+        },
+        "6-12mo": {
+          "churn_rate": 0.0168,
+          "count": 91584,
+          "churners": 1536,
+          "is_stable": true
+        },
+        "2-3yr": {
+          "churn_rate": 0.0152,
+          "count": 75073,
+          "churners": 1140,
+          "is_stable": true
+        },
+        "10yr+": {
+          "churn_rate": 0.0082,
+          "count": 39963,
+          "churners": 328,
+          "is_stable": true
+        },
+        "3-6mo": {
+          "churn_rate": 0.0139,
+          "count": 39004,
+          "churners": 544,
+          "is_stable": true
+        },
+        "1-3mo": {
+          "churn_rate": 0.0125,
+          "count": 26948,
+          "churners": 337,
+          "is_stable": true
+        },
+        "0-1mo": {
+          "churn_rate": 0.0164,
+          "count": 12863,
+          "churners": 211,
+          "is_stable": true
+        }
+      }
+    },
+    "Train_Only": {
+      "type": "categorical",
+      "n_valid": 111257,
+      "n_total": 111257,
+      "sample_stability": {
+        "n_total": 111257,
+        "n_churners": 47330,
+        "n_non_churners": 63927,
+        "is_stable": true,
+        "stability_flags": {
+          "sufficient_sample": true,
+          "sufficient_events": true
+        }
+      },
+      "descriptive_stats": {
+        "n_unique": 9,
+        "top_categories": {
+          "3-5yr": 25275,
+          "1-2yr": 23796,
+          "5-10yr": 19642,
+          "6-12mo": 13678,
+          "2-3yr": 12760,
+          "3-6mo": 5418,
+          "1-3mo": 4015,
+          "10yr+": 3899,
+          "0-1mo": 2774
+        },
+        "missing_count": 0,
+        "missing_pct": 0.0
+      },
+      "association": {
+        "chi_squared": 463.22636183179645,
+        "p_value": 5.4131423705515295e-95,
+        "cramers_v": 0.06452573508635802,
+        "strength": "weak"
+      },
+      "churn_by_category_top10": {
+        "3-5yr": {
+          "churn_rate": 0.4425,
+          "count": 25275,
+          "churners": 11183,
+          "is_stable": true
+        },
+        "1-2yr": {
+          "churn_rate": 0.4064,
+          "count": 23796,
+          "churners": 9671,
+          "is_stable": true
+        },
+        "5-10yr": {
+          "churn_rate": 0.3916,
+          "count": 19642,
+          "churners": 7692,
+          "is_stable": true
+        },
+        "6-12mo": {
+          "churn_rate": 0.398,
+          "count": 13678,
+          "churners": 5444,
+          "is_stable": true
+        },
+        "2-3yr": {
+          "churn_rate": 0.4618,
+          "count": 12760,
+          "churners": 5892,
+          "is_stable": true
+        },
+        "3-6mo": {
+          "churn_rate": 0.4356,
+          "count": 5418,
+          "churners": 2360,
+          "is_stable": true
+        },
+        "1-3mo": {
+          "churn_rate": 0.4493,
+          "count": 4015,
+          "churners": 1804,
+          "is_stable": true
+        },
+        "10yr+": {
+          "churn_rate": 0.4519,
+          "count": 3899,
+          "churners": 1762,
+          "is_stable": true
+        },
+        "0-1mo": {
+          "churn_rate": 0.5487,
+          "count": 2774,
+          "churners": 1522,
+          "is_stable": true
+        }
+      }
+    },
+    "Val_Only": {
+      "type": "categorical",
+      "n_valid": 56153,
+      "n_total": 56153,
+      "sample_stability": {
+        "n_total": 56153,
+        "n_churners": 13206,
+        "n_non_churners": 42947,
+        "is_stable": true,
+        "stability_flags": {
+          "sufficient_sample": true,
+          "sufficient_events": true
+        }
+      },
+      "descriptive_stats": {
+        "n_unique": 9,
+        "top_categories": {
+          "0-1mo": 17279,
+          "3-5yr": 9281,
+          "5-10yr": 7654,
+          "1-2yr": 7383,
+          "2-3yr": 5493,
+          "6-12mo": 3535,
+          "3-6mo": 1930,
+          "10yr+": 1860,
+          "1-3mo": 1738
+        },
+        "missing_count": 0,
+        "missing_pct": 0.0
+      },
+      "association": {
+        "chi_squared": 2912.6393691836465,
+        "p_value": 0.0,
+        "cramers_v": 0.22774920827827438,
+        "strength": "moderate"
+      },
+      "churn_by_category_top10": {
+        "0-1mo": {
+          "churn_rate": 0.1045,
+          "count": 17279,
+          "churners": 1806,
+          "is_stable": true
+        },
+        "3-5yr": {
+          "churn_rate": 0.2606,
+          "count": 9281,
+          "churners": 2419,
+          "is_stable": true
+        },
+        "5-10yr": {
+          "churn_rate": 0.2297,
+          "count": 7654,
+          "churners": 1758,
+          "is_stable": true
+        },
+        "1-2yr": {
+          "churn_rate": 0.3406,
+          "count": 7383,
+          "churners": 2515,
+          "is_stable": true
+        },
+        "2-3yr": {
+          "churn_rate": 0.3159,
+          "count": 5493,
+          "churners": 1735,
+          "is_stable": true
+        },
+        "6-12mo": {
+          "churn_rate": 0.3567,
+          "count": 3535,
+          "churners": 1261,
+          "is_stable": true
+        },
+        "3-6mo": {
+          "churn_rate": 0.3585,
+          "count": 1930,
+          "churners": 692,
+          "is_stable": true
+        },
+        "10yr+": {
+          "churn_rate": 0.2215,
+          "count": 1860,
+          "churners": 412,
+          "is_stable": true
+        },
+        "1-3mo": {
+          "churn_rate": 0.3498,
+          "count": 1738,
+          "churners": 608,
+          "is_stable": true
+        }
+      }
+    }
+  },
+  "population_comparison": {
+    "chi_squared": 132206.4141388013,
+    "p_value": 0.0,
+    "significant": true
+  }
+}

@@ -1,0 +1,54 @@
+{
+    "title": "Churn Rate by Registration Method",
+    "data": [
+        {
+            "registered_via": 4,
+            "N": 52744,
+            "churners": 12185,
+            "not_churned": 40559,
+            "churn_rate_pct": 23.102154
+        },
+        {
+            "registered_via": 3,
+            "N": 106459,
+            "churners": 18338,
+            "not_churned": 88121,
+            "churn_rate_pct": 17.225411
+        },
+        {
+            "registered_via": 9,
+            "N": 235689,
+            "churners": 29893,
+            "not_churned": 205796,
+            "churn_rate_pct": 12.683239
+        },
+        {
+            "registered_via": 13,
+            "N": 3391,
+            "churners": 335,
+            "not_churned": 3056,
+            "churn_rate_pct": 9.879092
+        },
+        {
+            "registered_via": 7,
+            "N": 462684,
+            "churners": 20697,
+            "not_churned": 441987,
+            "churn_rate_pct": 4.473247
+        }
+    ],
+    "summary_statistics": {
+        "standard_deviation_pct": 7.09,
+        "mean_churn_rate_pct": 13.47,
+        "min_churn_rate_pct": 4.47,
+        "max_churn_rate_pct": 23.10,
+        "range_pct": 18.63
+    },
+    "statistical_test": {
+        "description": "Test whether registration method is significantly associated with churn",
+        "method": "Chi-squared",
+        "chi_squared": 10045.19,
+        "p_value": 0.0,
+        "conclusion": "Registration method is significantly associated with churn"
+    }
+}

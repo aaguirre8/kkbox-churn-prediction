@@ -1,0 +1,143 @@
+{
+  "feature_name": "is_auto_renew_first",
+  "feature_type": "binary",
+  "by_population": {
+    "Shared": {
+      "type": "binary",
+      "n_valid": 868533,
+      "n_total": 868533,
+      "sample_stability": {
+        "n_total": 868533,
+        "n_churners": 10931,
+        "n_non_churners": 857602,
+        "is_stable": true,
+        "stability_flags": {
+          "sufficient_sample": true,
+          "sufficient_events": true
+        }
+      },
+      "descriptive_stats": {
+        "value_0_count": 810189,
+        "value_1_count": 58344,
+        "value_0_pct": 93.28246595120739,
+        "value_1_pct": 6.71753404879262,
+        "missing_count": 0,
+        "missing_pct": 0.0
+      },
+      "association": {
+        "chi_squared": 15293.911085372434,
+        "p_value": 0.0,
+        "phi_coefficient": 0.1326985319941041,
+        "odds_ratio": 8.358669632769724,
+        "strength": "moderate"
+      },
+      "churn_by_value": {
+        "0": {
+          "churn_rate": 0.06771904566022213,
+          "count": 58344,
+          "churners": 3951,
+          "is_stable": true
+        },
+        "1": {
+          "churn_rate": 0.008615273720082597,
+          "count": 810189,
+          "churners": 6980,
+          "is_stable": true
+        }
+      }
+    },
+    "Train_Only": {
+      "type": "binary",
+      "n_valid": 122303,
+      "n_total": 122303,
+      "sample_stability": {
+        "n_total": 122303,
+        "n_churners": 51879,
+        "n_non_churners": 70424,
+        "is_stable": true,
+        "stability_flags": {
+          "sufficient_sample": true,
+          "sufficient_events": true
+        }
+      },
+      "descriptive_stats": {
+        "value_0_count": 68897,
+        "value_1_count": 53406,
+        "value_0_pct": 56.33304170788942,
+        "value_1_pct": 43.66695829211058,
+        "missing_count": 0,
+        "missing_pct": 0.0
+      },
+      "association": {
+        "chi_squared": 11791.521137905856,
+        "p_value": 0.0,
+        "phi_coefficient": 0.3105034013191115,
+        "odds_ratio": 3.665958287222976,
+        "strength": "strong"
+      },
+      "churn_by_value": {
+        "0": {
+          "churn_rate": 0.5984908062764484,
+          "count": 53406,
+          "churners": 31963,
+          "is_stable": true
+        },
+        "1": {
+          "churn_rate": 0.2890691902405039,
+          "count": 68897,
+          "churners": 19916,
+          "is_stable": true
+        }
+      }
+    },
+    "Val_Only": {
+      "type": "binary",
+      "n_valid": 60891,
+      "n_total": 60891,
+      "sample_stability": {
+        "n_total": 60891,
+        "n_churners": 14140,
+        "n_non_churners": 46751,
+        "is_stable": true,
+        "stability_flags": {
+          "sufficient_sample": true,
+          "sufficient_events": true
+        }
+      },
+      "descriptive_stats": {
+        "value_0_count": 34866,
+        "value_1_count": 26025,
+        "value_0_pct": 57.259693550771054,
+        "value_1_pct": 42.740306449228946,
+        "missing_count": 0,
+        "missing_pct": 0.0
+      },
+      "association": {
+        "chi_squared": 11606.057579010494,
+        "p_value": 0.0,
+        "phi_coefficient": 0.4365819810355881,
+        "odds_ratio": 10.216563191836208,
+        "strength": "strong"
+      },
+      "churn_by_value": {
+        "0": {
+          "churn_rate": 0.4456099903938521,
+          "count": 26025,
+          "churners": 11597,
+          "is_stable": true
+        },
+        "1": {
+          "churn_rate": 0.07293638501692193,
+          "count": 34866,
+          "churners": 2543,
+          "is_stable": true
+        }
+      }
+    }
+  },
+  "population_comparison": {
+    "chi_squared": 178453.87353419993,
+    "p_value": 0.0,
+    "significant": true
+  }
+}

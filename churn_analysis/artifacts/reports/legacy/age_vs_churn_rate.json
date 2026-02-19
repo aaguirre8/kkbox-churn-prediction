@@ -1,0 +1,180 @@
+{
+    "churn_rate_age_missing": 0.06343289095664399,
+    "churn_rate_age_provided": 0.13272974243230262,
+    "churn_rate_age_group": {
+        "<18": 0.271508,
+        "18-25": 0.167669,
+        "26-35": 0.109193,
+        "36-45": 0.104590,
+        "46-55": 0.093429,
+        "55+": 0.092799
+    },
+    "group_chisq_test": {
+        "description": "Test whether the age groups have significantly different churn rates.",
+        "test": "Chi-squared test",
+        "statistic": 5792.19,
+        "p_value": 0.0,
+        "degrees_of_freedom": 5,
+        "association": "significant"
+    },
+    "pairwise_comparisons": [
+        {
+            "groups": [
+                "<18",
+                "18-25"
+            ],
+            "chi2": 1127.07,
+            "p_value": 0.0000
+        },
+        {
+            "groups": [
+                "<18",
+                "26-35"
+            ],
+            "chi2": 3897.36,
+            "p_value": 0.0000
+        },
+        {
+            "groups": [
+                "<18",
+                "36-45"
+            ],
+            "chi2": 3099.08,
+            "p_value": 0.0000
+        },
+        {
+            "groups": [
+                "<18",
+                "46-55"
+            ],
+            "chi2": 2059.38,
+            "p_value": 0.0000
+        },
+        {
+            "groups": [
+                "<18",
+                "55+"
+            ],
+            "chi2": 745.46,
+            "p_value": 0.0000
+        },
+        {
+            "groups": [
+                "18-25",
+                "26-35"
+            ],
+            "chi2": 2042.11,
+            "p_value": 0.0000
+        },
+        {
+            "groups": [
+                "18-25",
+                "36-45"
+            ],
+            "chi2": 1238.39,
+            "p_value": 0.0000
+        },
+        {
+            "groups": [
+                "18-25",
+                "46-55"
+            ],
+            "chi2": 715.86,
+            "p_value": 0.0000
+        },
+        {
+            "groups": [
+                "18-25",
+                "55+"
+            ],
+            "chi2": 209.68,
+            "p_value": 0.0000
+        },
+        {
+            "groups": [
+                "26-35",
+                "36-45"
+            ],
+            "chi2": 9.47,
+            "p_value": 0.0021
+        },
+        {
+            "groups": [
+                "26-35",
+                "46-55"
+            ],
+            "chi2": 46.38,
+            "p_value": 0.0000
+        },
+        {
+            "groups": [
+                "26-35",
+                "55+"
+            ],
+            "chi2": 14.31,
+            "p_value": 0.0002
+        },
+        {
+            "groups": [
+                "36-45",
+                "46-55"
+            ],
+            "chi2": 20.29,
+            "p_value": 0.0000
+        },
+        {
+            "groups": [
+                "36-45",
+                "55+"
+            ],
+            "chi2": 7.26,
+            "p_value": 0.0071
+        },
+        {
+            "groups": [
+                "46-55",
+                "55+"
+            ],
+            "chi2": 0.01,
+            "p_value": 0.9086
+        }
+    ],
+    "age_group_sample_sizes": [
+        {
+            "age_group": "<18",
+            "N": 17900,
+            "churners": 4860,
+            "rate": 0.272
+        },
+        {
+            "age_group": "18-25",
+            "N": 117392,
+            "churners": 19683,
+            "rate": 0.168
+        },
+        {
+            "age_group": "26-35",
+            "N": 167438,
+            "churners": 18283,
+            "rate": 0.109
+        },
+        {
+            "age_group": "36-45",
+            "N": 58361,
+            "churners": 6104,
+            "rate": 0.105
+        },
+        {
+            "age_group": "46-55",
+            "N": 20133,
+            "churners": 1881,
+            "rate": 0.093
+        },
+        {
+            "age_group": "55+",
+            "N": 5388,
+            "churners": 500,
+            "rate": 0.093
+        }
+    ]
+}

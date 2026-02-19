@@ -1,0 +1,20 @@
+{
+    "point_biserial": {
+        "r": 0.002,
+        "p": 0.07871
+    },
+    "spearman": {
+        "rho": 0.009,
+        "p": 2.152e-15
+    },
+    "ks_test": {
+        "statistic": 0.0460,
+        "p": 3.483e-136
+    },
+    "t_test": {
+        "t": 1.76,
+        "p": 0.07871
+    },
+    "mean_tenure_churners": 1301.1,
+    "mean_tenure_non_churners": 1294.0
+}

@@ -1,0 +1,65 @@
+================================================================================
+GENDER DATA PROCESSING
+================================================================================
+
+Missingness Summary:
+  Total records: 1,051,727
+  Missing gender: 631,240 (60.02%)
+  Provided gender: 420,487 (39.98%)
+
+================================================================================
+GENDER_MISSING CORRELATION WITH CHURN
+================================================================================
+
+Shared (N=868,533):
+  χ²=746.05, p=2.900e-164, V=0.0293
+  Churn (missing): 1.00%
+  Churn (provided): 1.67%
+  Difference: 0.67 pp
+  Verdict: WEAK signal, KEEP gender_missing
+
+Train_Only (N=122,303):
+  χ²=1470.04, p=0.000e+00, V=0.1096
+  Churn (missing): 37.15%
+  Churn (provided): 48.00%
+  Difference: 10.84 pp
+  Verdict: STRONG signal, KEEP gender_missing
+
+Val_Only (N=60,891):
+  χ²=1074.92, p=9.313e-236, V=0.1329
+  Churn (missing): 17.80%
+  Churn (provided): 29.03%
+  Difference: 11.23 pp
+  Verdict: STRONG signal, KEEP gender_missing
+
+================================================================================
+MALE vs FEMALE COMPARISON (Provided Gender Only)
+================================================================================
+
+Shared (N=331,712):
+  χ²=0.02, p=8.910e-01
+  Churn (male): 1.67%
+  Churn (female): 1.68%
+  Difference: 0.01 pp
+  Verdict: Not significant
+
+Train_Only (N=59,374):
+  χ²=8.14, p=4.322e-03
+  Churn (male): 48.55%
+  Churn (female): 47.38%
+  Difference: 1.18 pp
+  Verdict: Statistically significant, but TRIVIAL effect (<2 pp)
+
+Val_Only (N=29,401):
+  χ²=3.48, p=6.200e-02
+  Churn (male): 29.50%
+  Churn (female): 28.50%
+  Difference: 1.00 pp
+  Verdict: Not significant
+
+================================================================================
+FINAL RECOMMENDATION
+================================================================================
+✓ CREATE: gender_missing (strong signal)
+✗ DROP: gender categories (male/female distinction is trivial)
+================================================================================

@@ -1,0 +1,31 @@
+{
+    "title": "Churn Rate by Gender",
+    "churn_rates": {
+        "female": {
+            "N": 184344,
+            "churners": 23940,
+            "not_churned": 160404,
+            "churn_rate_pct": 12.98659
+        },
+        "male": {
+            "N": 204561,
+            "churners": 26396,
+            "not_churned": 178165,
+            "churn_rate_pct": 12.90373
+        },
+        "not_specified": {
+            "N": 472062,
+            "churners": 31112,
+            "not_churned": 440950,
+            "churn_rate_pct": 6.59066
+        }
+    },
+    "statistical_test": {
+        "description": "Test whether female and male churn differ significantly",
+        "comparison": "Male vs. Female",
+        "method": "Chi-squared",
+        "chi_squared": 0.58,
+        "p_value": 0.4449,
+        "conclusion": "Male and female are statistically indistinguishable"
+    }
+}

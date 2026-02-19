@@ -1,0 +1,14 @@
+{
+    "title": "Churn rates by gender missingness",
+    "churn_rates": {
+        "gender_missing": 0.0659,
+        "gender_provided": 0.1294
+    },
+    "statistical_test": {
+        "description": "Test whether missingness has predictive power",
+        "method": "Chi-squared",
+        "chi_squared": 10045.19,
+        "p_value": 0.0,
+        "conclusion": "Missingness is significantly associated with churn"
+    }
+}

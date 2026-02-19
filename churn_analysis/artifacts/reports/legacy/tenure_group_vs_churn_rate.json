@@ -1,0 +1,82 @@
+{
+    "chi_square_test": {
+        "statistic": 3333.26,
+        "p": 0.0
+    },
+    "churn_rate_by_tenure_group": {
+        "0-1mo": 0.486177,
+        "1-3mo": 0.102904,
+        "3-6mo": 0.080458,
+        "6-12mo": 0.072962,
+        "1-2yr": 0.090214,
+        "2-3yr": 0.119091,
+        "3-5yr": 0.100248,
+        "5-10yr": 0.096918,
+        "10yr+": 0.078657
+    },
+    "detailed_statistics": [
+        {
+            "tenure_group": "0-1mo",
+            "N": 1049,
+            "churners": 510,
+            "not_churned": 539,
+            "churn_rate_pct": 48.617731
+        },
+        {
+            "tenure_group": "2-3yr",
+            "N": 81719,
+            "churners": 9732,
+            "not_churned": 71987,
+            "churn_rate_pct": 11.909103
+        },
+        {
+            "tenure_group": "1-3mo",
+            "N": 32749,
+            "churners": 3370,
+            "not_churned": 29379,
+            "churn_rate_pct": 10.290391
+        },
+        {
+            "tenure_group": "3-5yr",
+            "N": 190518,
+            "churners": 19099,
+            "not_churned": 171419,
+            "churn_rate_pct": 10.024775
+        },
+        {
+            "tenure_group": "5-10yr",
+            "N": 177098,
+            "churners": 17164,
+            "not_churned": 159934,
+            "churn_rate_pct": 9.691809
+        },
+        {
+            "tenure_group": "1-2yr",
+            "N": 197751,
+            "churners": 17840,
+            "not_churned": 179911,
+            "churn_rate_pct": 9.021446
+        },
+        {
+            "tenure_group": "3-6mo",
+            "N": 42457,
+            "churners": 3416,
+            "not_churned": 39041,
+            "churn_rate_pct": 8.045788
+        },
+        {
+            "tenure_group": "10yr+",
+            "N": 48489,
+            "churners": 3814,
+            "not_churned": 44675,
+            "churn_rate_pct": 7.865701
+        },
+        {
+            "tenure_group": "6-12mo",
+            "N": 89129,
+            "churners": 6503,
+            "not_churned": 82626,
+            "churn_rate_pct": 7.296166
+        }
+    ]
+}

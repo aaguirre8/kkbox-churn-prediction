@@ -1,0 +1,424 @@
+
+================================================================================
+ANALYZING 5 FEATURES
+Populations: Shared, Train_Only, Val_Only
+================================================================================
+
+================================================================================
+FEATURE: BD
+================================================================================
+Type: continuous
+
+Shared (N=868,533, Valid=764,225)
+------------------------------------------------------------
+Sample Stability: ✓ STABLE
+  Total: 868,533 | Churners: 9,876
+
+Descriptive Statistics:
+  Mean: 13.22 | Median: 0.00 | Std: 20.49
+  Range: [-3152.00, 2016.00]
+  Missing: 104,308 (12.01%)
+
+Correlation with Churn:
+  Point-biserial r: +0.0120 (***) [weak]
+  Spearman r:       +0.0151 (***) [weak]
+
+By Churn Status:
+  Churners:     15.37
+  Non-churners: 13.19
+  Difference:   2.18
+
+Distribution Tests:
+  K-S statistic: 0.1261 (***)
+  t-statistic:   +10.5127 (***)
+
+Train_Only (N=122,303, Valid=111,308)
+------------------------------------------------------------
+Sample Stability: ✓ STABLE
+  Total: 122,303 | Churners: 47,360
+
+Descriptive Statistics:
+  Mean: 15.11 | Median: 18.00 | Std: 18.35
+  Range: [-51.00, 1052.00]
+  Missing: 10,995 (8.99%)
+
+Correlation with Churn:
+  Point-biserial r: +0.0869 (***) [weak]
+  Spearman r:       +0.1013 (***) [moderate]
+
+By Churn Status:
+  Churners:     16.96
+  Non-churners: 13.74
+  Difference:   3.23
+
+Distribution Tests:
+  K-S statistic: 0.1206 (***)
+  t-statistic:   +29.1060 (***)
+
+Val_Only (N=60,891, Valid=56,154)
+------------------------------------------------------------
+Sample Stability: ✓ STABLE
+  Total: 60,891 | Churners: 13,206
+
+Descriptive Statistics:
+  Mean: 14.16 | Median: 17.00 | Std: 16.17
+  Range: [-49.00, 950.00]
+  Missing: 4,737 (7.78%)
+
+Correlation with Churn:
+  Point-biserial r: +0.0960 (***) [weak]
+  Spearman r:       +0.0982 (***) [weak]
+
+By Churn Status:
+  Churners:     16.96
+  Non-churners: 13.30
+  Difference:   3.66
+
+Distribution Tests:
+  K-S statistic: 0.1677 (***)
+  t-statistic:   +22.8598 (***)
+
+================================================================================
+CROSS-POPULATION COMPARISON
+================================================================================
+
+Distribution Differences (Kolmogorov-Smirnov Test):
+  Comparison                        KS Statistic      p-value    Sig
+  ------------------------------ --------------- ------------ ------
+  Shared_vs_Train_Only                    0.1056   0.0000e+00  *** ✓
+  Shared_vs_Val_Only                      0.0890   0.0000e+00  *** ✓
+  Train_Only_vs_Val_Only                  0.0377   1.4792e-46  *** ✓
+
+================================================================================
+FEATURE: GENDER
+================================================================================
+Type: categorical
+
+Shared (N=868,533, Valid=764,225)
+------------------------------------------------------------
+Sample Stability: ✓ STABLE
+  Total: 868,533 | Churners: 9,876
+
+Descriptive Statistics:
+  Unique values: 3
+  Missing: 104,308 (1200.97%)
+
+Association with Churn:
+  Chi-squared: 670.72 (***)
+  Cramér's V:  0.0296 [weak]
+
+Churn Rate by Category (Top 10):
+  Category          Churn Rate          N   Stable
+  --------------- ------------ ---------- --------
+  nan                   1.00%    432,513        ✓
+  male                  1.67%    174,609        ✓
+  female                1.68%    157,103        ✓
+
+Train_Only (N=122,303, Valid=111,308)
+------------------------------------------------------------
+Sample Stability: ✓ STABLE
+  Total: 122,303 | Churners: 47,360
+
+Descriptive Statistics:
+  Unique values: 3
+  Missing: 10,995 (899.00%)
+
+Association with Churn:
+  Chi-squared: 1553.95 (***)
+  Cramér's V:  0.1182 [moderate]
+
+Churn Rate by Category (Top 10):
+  Category          Churn Rate          N   Stable
+  --------------- ------------ ---------- --------
+  nan                  36.32%     51,934        ✓
+  male                 48.55%     31,356        ✓
+  female               47.38%     28,018        ✓
+
+Val_Only (N=60,891, Valid=56,154)
+------------------------------------------------------------
+Sample Stability: ✓ STABLE
+  Total: 60,891 | Churners: 13,206
+
+Descriptive Statistics:
+  Unique values: 3
+  Missing: 4,737 (777.95%)
+
+Association with Churn:
+  Chi-squared: 1046.51 (***)
+  Cramér's V:  0.1365 [moderate]
+
+Churn Rate by Category (Top 10):
+  Category          Churn Rate          N   Stable
+  --------------- ------------ ---------- --------
+  nan                  17.46%     26,753        ✓
+  male                 29.50%     15,491        ✓
+  female               28.50%     13,910        ✓
+
+================================================================================
+CROSS-POPULATION COMPARISON
+================================================================================
+
+Feature Distribution vs Population:
+  Chi-squared: 5134.95 (***)
+  p-value: 0.0000e+00
+  Interpretation: Populations DIFFER significantly
+
+================================================================================
+FEATURE: CITY
+================================================================================
+Type: categorical
+
+Shared (N=868,533, Valid=764,225)
+------------------------------------------------------------
+Sample Stability: ✓ STABLE
+  Total: 868,533 | Churners: 9,876
+
+Descriptive Statistics:
+  Unique values: 21
+  Missing: 104,308 (1200.97%)
+
+Association with Churn:
+  Chi-squared: 676.56 (***)
+  Cramér's V:  0.0298 [weak]
+
+Churn Rate by Category (Top 10):
+  Category          Churn Rate          N   Stable
+  --------------- ------------ ---------- --------
+  1                     0.99%    405,375        ✓
+  13                    1.49%     84,118        ✓
+  5                     1.64%     60,240        ✓
+  4                     1.67%     40,511        ✓
+  15                    1.69%     36,900        ✓
+  22                    1.74%     35,901        ✓
+  6                     1.80%     22,198        ✓
+  14                    1.48%     17,375        ✓
+  12                    1.77%      9,595        ✓
+  9                     1.63%      8,246        ✓
+
+Train_Only (N=122,303, Valid=111,308)
+------------------------------------------------------------
+Sample Stability: ✓ STABLE
+  Total: 122,303 | Churners: 47,360
+
+Descriptive Statistics:
+  Unique values: 21
+  Missing: 10,995 (899.00%)
+
+Association with Churn:
+  Chi-squared: 1392.81 (***)
+  Cramér's V:  0.1119 [moderate]
+
+Churn Rate by Category (Top 10):
+  Category          Churn Rate          N   Stable
+  --------------- ------------ ---------- --------
+  1                    36.37%     48,979        ✓
+  13                   45.91%     14,046        ✓
+  5                    47.67%     10,955        ✓
+  4                    48.42%      7,369        ✓
+  15                   47.19%      6,404        ✓
+  22                   47.03%      6,154        ✓
+  6                    48.39%      3,782        ✓
+  14                   47.51%      2,766        ✓
+  12                   48.73%      1,933        ✓
+  9                    48.46%      1,300        ✓
+
+Val_Only (N=60,891, Valid=56,154)
+------------------------------------------------------------
+Sample Stability: ✓ STABLE
+  Total: 60,891 | Churners: 13,206
+
+Descriptive Statistics:
+  Unique values: 21
+  Missing: 4,737 (777.95%)
+
+Association with Churn:
+  Chi-squared: 764.24 (***)
+  Cramér's V:  0.1167 [moderate]
+
+Churn Rate by Category (Top 10):
+  Category          Churn Rate          N   Stable
+  --------------- ------------ ---------- --------
+  1                    18.43%     26,347        ✓
+  13                   26.53%      5,993        ✓
+  5                    28.75%      4,956        ✓
+  4                    28.83%      3,320        ✓
+  22                   27.29%      3,301        ✓
+  15                   27.31%      3,251        ✓
+  6                    28.45%      2,088        ✓
+  14                   26.18%      1,375        ✓
+  12                   30.13%        843        ⚠
+  11                   27.17%        784        ⚠
+
+================================================================================
+CROSS-POPULATION COMPARISON
+================================================================================
+
+Feature Distribution vs Population:
+  Chi-squared: 4221.83 (***)
+  p-value: 0.0000e+00
+  Interpretation: Populations DIFFER significantly
+
+================================================================================
+FEATURE: REGISTERED_VIA
+================================================================================
+Type: categorical
+
+Shared (N=868,533, Valid=764,225)
+------------------------------------------------------------
+Sample Stability: ✓ STABLE
+  Total: 868,533 | Churners: 9,876
+
+Descriptive Statistics:
+  Unique values: 5
+  Missing: 104,308 (1200.97%)
+
+Association with Churn:
+  Chi-squared: 4042.78 (***)
+  Cramér's V:  0.0727 [weak]
+
+Churn Rate by Category (Top 10):
+  Category          Churn Rate          N   Stable
+  --------------- ------------ ---------- --------
+  7                     0.72%    440,745        ✓
+  9                     1.58%    201,553        ✓
+  3                     2.51%     83,470        ✓
+  4                     3.84%     35,738        ✓
+  13                    1.32%      2,719        ⚠
+
+Train_Only (N=122,303, Valid=111,308)
+------------------------------------------------------------
+Sample Stability: ✓ STABLE
+  Total: 122,303 | Churners: 47,360
+
+Descriptive Statistics:
+  Unique values: 5
+  Missing: 10,995 (899.00%)
+
+Association with Churn:
+  Chi-squared: 6340.60 (***)
+  Cramér's V:  0.2387 [moderate]
+
+Churn Rate by Category (Top 10):
+  Category          Churn Rate          N   Stable
+  --------------- ------------ ---------- --------
+  7                    27.46%     41,340        ✓
+  9                    49.38%     34,567        ✓
+  3                    51.53%     21,791        ✓
+  4                    56.51%     13,281        ✓
+  13                   62.31%        329        ⚠
+
+Val_Only (N=60,891, Valid=56,154)
+------------------------------------------------------------
+Sample Stability: ✓ STABLE
+  Total: 60,891 | Churners: 13,206
+
+Descriptive Statistics:
+  Unique values: 5
+  Missing: 4,737 (777.95%)
+
+Association with Churn:
+  Chi-squared: 5149.27 (***)
+  Cramér's V:  0.3028 [strong]
+
+Churn Rate by Category (Top 10):
+  Category          Churn Rate          N   Stable
+  --------------- ------------ ---------- --------
+  7                     4.19%     16,703        ✓
+  9                    28.66%     16,341        ✓
+  3                    33.26%     12,344        ✓
+  4                    35.31%     10,178        ✓
+  13                   20.92%        588        ⚠
+
+================================================================================
+CROSS-POPULATION COMPARISON
+================================================================================
+
+Feature Distribution vs Population:
+  Chi-squared: 46506.35 (***)
+  p-value: 0.0000e+00
+  Interpretation: Populations DIFFER significantly
+
+================================================================================
+FEATURE: IS_CANCEL_SUM
+================================================================================
+Type: continuous
+
+Shared (N=868,533, Valid=868,533)
+------------------------------------------------------------
+Sample Stability: ✓ STABLE
+  Total: 868,533 | Churners: 10,931
+
+Descriptive Statistics:
+  Mean: 0.24 | Median: 0.00 | Std: 0.55
+  Range: [0.00, 20.00]
+  Missing: 0 (0.00%)
+
+Correlation with Churn:
+  Point-biserial r: -0.0120 (***) [weak]
+  Spearman r:       -0.0157 (***) [weak]
+
+By Churn Status:
+  Churners:     0.19
+  Non-churners: 0.24
+  Difference:   0.06
+
+Distribution Tests:
+  K-S statistic: 0.0576 (***)
+  t-statistic:   -11.1980 (***)
+
+Train_Only (N=122,303, Valid=122,303)
+------------------------------------------------------------
+Sample Stability: ✓ STABLE
+  Total: 122,303 | Churners: 51,879
+
+Descriptive Statistics:
+  Mean: 0.29 | Median: 0.00 | Std: 0.62
+  Range: [0.00, 10.00]
+  Missing: 0 (0.00%)
+
+Correlation with Churn:
+  Point-biserial r: +0.1148 (***) [moderate]
+  Spearman r:       +0.1075 (***) [moderate]
+
+By Churn Status:
+  Churners:     0.37
+  Non-churners: 0.23
+  Difference:   0.14
+
+Distribution Tests:
+  K-S statistic: 0.0854 (***)
+  t-statistic:   +40.4084 (***)
+
+Val_Only (N=60,891, Valid=60,891)
+------------------------------------------------------------
+Sample Stability: ✓ STABLE
+  Total: 60,891 | Churners: 14,140
+
+Descriptive Statistics:
+  Mean: 0.01 | Median: 0.00 | Std: 0.12
+  Range: [0.00, 3.00]
+  Missing: 0 (0.00%)
+
+Correlation with Churn:
+  Point-biserial r: +0.0985 (***) [weak]
+  Spearman r:       +0.1003 (***) [moderate]
+
+By Churn Status:
+  Churners:     0.04
+  Non-churners: 0.01
+  Difference:   0.03
+
+Distribution Tests:
+  K-S statistic: 0.0285 (***)
+  t-statistic:   +24.4258 (***)
+
+================================================================================
+CROSS-POPULATION COMPARISON
+================================================================================
+
+Distribution Differences (Kolmogorov-Smirnov Test):
+  Comparison                        KS Statistic      p-value    Sig
+  ------------------------------ --------------- ------------ ------
+  Shared_vs_Train_Only                    0.0246   5.2115e-57  *** ✓
+  Shared_vs_Val_Only                      0.1849   0.0000e+00  *** ✓
+  Train_Only_vs_Val_Only                  0.2095   0.0000e+00  *** ✓

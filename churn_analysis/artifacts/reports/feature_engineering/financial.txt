@@ -1,0 +1,73 @@
+================================================================================
+FINANCIAL LEVEL 2 FEATURES: DISCOUNT & PRICE PER DAY
+================================================================================
+
+Discount Distribution (Last Transaction):
+  Mean discount: $0.51
+  Median discount: $0.00
+  Min discount: $-1788.00
+  Max discount: $180.00
+
+  Users who overpaid (discount < 0): 0.00%
+  Users with no discount (discount = 0): 99.61%
+  Users who got discount (discount > 0): 0.39%
+
+================================================================================
+Price Per Day Distribution (Last Transaction):
+  Mean price/day: $4.32
+  Median price/day: $4.97
+  Min price/day: $0.00
+  Max price/day: $7.00
+  Missing (div by zero): 3
+
+  99th percentile: $6.00
+  Outliers (>99th percentile): 0.00%
+
+================================================================================
+CORRELATION WITH CHURN (Quick Check)
+================================================================================
+
+Shared (N=868,533):
+  Discount correlation: r=0.0142, p=3.701e-40
+  Price/day correlation: r=0.0521, p=0.000e+00
+  Discount (churners): $1.25
+  Discount (non-churners): $0.26
+  Difference: $0.99
+  Price/day (churners): $4.69
+  Price/day (non-churners): $4.28
+  Difference: $0.41
+
+Train_Only (N=122,303):
+  Discount correlation: r=0.0629, p=1.711e-107
+  Price/day correlation: r=0.1196, p=0.000e+00
+  Discount (churners): $1.95
+  Discount (non-churners): $0.39
+  Difference: $1.56
+  Price/day (churners): $4.46
+  Price/day (non-churners): $4.35
+  Difference: $0.11
+
+Val_Only (N=60,891):
+  Discount correlation: r=0.0747, p=3.586e-76
+  Price/day correlation: r=0.1992, p=0.000e+00
+  Discount (churners): $5.66
+  Discount (non-churners): $1.89
+  Difference: $3.77
+  Price/day (churners): $4.91
+  Price/day (non-churners): $4.52
+  Difference: $0.38
+
+================================================================================
+FEATURE CREATION COMPLETE
+================================================================================
+✓ Created: discount_last (plan_list_price - actual_amount_paid)
+✓ Created: price_per_day_last (actual_amount_paid / payment_plan_days)
+
+Recommendation:
+  - If discount correlation is negative: Discounts are protective (or loyalty signal)
+  - If discount correlation is positive: Overpayment is risky (fees/poor value)
+  - If price/day correlation is negative: Higher daily cost → higher churn (price sensitivity)
+  - If price/day correlation is positive: Still confounded (need more controls)
+================================================================================
+
+✓ Validation passed

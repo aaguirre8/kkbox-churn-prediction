@@ -1,0 +1,159 @@
+{
+    "churn_rate_by_city": [
+        {
+            "city": 21,
+            "N": 5199,
+            "churners": 765,
+            "not_churned": 4434,
+            "churn_rate_pct": 14.714368
+        },
+        {
+            "city": 12,
+            "N": 11383,
+            "churners": 1585,
+            "not_churned": 9798,
+            "churn_rate_pct": 13.924273
+        },
+        {
+            "city": 8,
+            "N": 7589,
+            "churners": 1021,
+            "not_churned": 6568,
+            "churn_rate_pct": 13.453683
+        },
+        {
+            "city": 3,
+            "N": 5057,
+            "churners": 672,
+            "not_churned": 4385,
+            "churn_rate_pct": 13.288511
+        },
+        {
+            "city": 10,
+            "N": 6470,
+            "churners": 858,
+            "not_churned": 5612,
+            "churn_rate_pct": 13.261206
+        },
+        {
+            "city": 5,
+            "N": 70706,
+            "churners": 9333,
+            "not_churned": 61373,
+            "churn_rate_pct": 13.199728
+        },
+        {
+            "city": 4,
+            "N": 47227,
+            "churners": 6094,
+            "not_churned": 41133,
+            "churn_rate_pct": 12.903636
+        },
+        {
+            "city": 6,
+            "N": 26066,
+            "churners": 3358,
+            "not_churned": 22708,
+            "churn_rate_pct": 12.882682
+        },
+        {
+            "city": 15,
+            "N": 43187,
+            "churners": 5538,
+            "not_churned": 37649,
+            "churn_rate_pct": 12.823303
+        },
+        {
+            "city": 9,
+            "N": 9526,
+            "churners": 1200,
+            "not_churned": 8326,
+            "churn_rate_pct": 12.597103
+        },
+        {
+            "city": 22,
+            "N": 41991,
+            "churners": 5284,
+            "not_churned": 36707,
+            "churn_rate_pct": 12.583649
+        },
+        {
+            "city": 13,
+            "N": 97136,
+            "churners": 11950,
+            "not_churned": 85186,
+            "churn_rate_pct": 12.302339
+        },
+        {
+            "city": 19,
+            "N": 140,
+            "churners": 17,
+            "not_churned": 123,
+            "churn_rate_pct": 12.142857
+        },
+        {
+            "city": 11,
+            "N": 9138,
+            "churners": 1096,
+            "not_churned": 8042,
+            "churn_rate_pct": 11.993872
+        },
+        {
+            "city": 14,
+            "N": 20013,
+            "churners": 2370,
+            "not_churned": 17643,
+            "churn_rate_pct": 11.842303
+        },
+        {
+            "city": 18,
+            "N": 7792,
+            "churners": 913,
+            "not_churned": 6879,
+            "churn_rate_pct": 11.717146
+        },
+        {
+            "city": 7,
+            "N": 2652,
+            "churners": 296,
+            "not_churned": 2356,
+            "churn_rate_pct": 11.161388
+        },
+        {
+            "city": 16,
+            "N": 944,
+            "churners": 104,
+            "not_churned": 840,
+            "churn_rate_pct": 11.016949
+        },
+        {
+            "city": 20,
+            "N": 677,
+            "churners": 72,
+            "not_churned": 605,
+            "churn_rate_pct": 10.635155
+        },
+        {
+            "city": 17,
+            "N": 5476,
+            "churners": 571,
+            "not_churned": 4905,
+            "churn_rate_pct": 10.427319
+        },
+        {
+            "city": 1,
+            "N": 442598,
+            "churners": 28351,
+            "not_churned": 414247,
+            "churn_rate_pct": 6.405587
+        }
+    ],
+    "group_chisq_test": {
+        "description": "Test whether cities have significantly different churn rates.",
+        "test": "Chi-squared test",
+        "statistic": 10097.01,
+        "p_value": 0.0,
+        "degrees_of_freedom": 20,
+        "association": "significant"
+    }
+}

@@ -1,0 +1,132 @@
+================================================================================
+PAYMENT_METHOD_ID (MOST RECENT) DATA PROCESSING
+================================================================================
+
+Payment Method Distribution Summary:
+  Total records: 1,051,727
+  Method 41 users: 589,089 (56.01%)
+  Other methods: 462,638 (43.99%)
+  Unique methods: 33
+
+================================================================================
+METHOD 41 vs OTHERS CORRELATION WITH CHURN
+================================================================================
+
+Shared (N=868,533):
+  χ²=2927.48, p=0.000e+00, V=0.0581
+  Churn (Method 41): 0.73%
+  Churn (Others): 2.06%
+  Difference: 1.32 pp
+  Verdict: MODERATE signal, KEEP is_method_41
+
+Train_Only (N=122,303):
+  χ²=8944.30, p=0.000e+00, V=0.2704
+  Churn (Method 41): 25.37%
+  Churn (Others): 52.90%
+  Difference: 27.53 pp
+  Verdict: VERY STRONG signal, KEEP is_method_41
+
+Val_Only (N=60,891):
+  χ²=6249.27, p=0.000e+00, V=0.3204
+  Churn (Method 41): 3.18%
+  Churn (Others): 32.35%
+  Difference: 29.17 pp
+  Verdict: VERY STRONG signal, KEEP is_method_41
+
+================================================================================
+ALL PAYMENT METHODS CHURN ANALYSIS (Train_Only)
+================================================================================
+NOTE: Using Train_Only to define tiers (prevent leakage)
+
+Top 15 Methods by User Count:
+
+================================================================================
+MONOTONICITY TEST (Spearman Correlation)
+================================================================================
+Spearman correlation: r=0.3121, p=0.000e+00
+Verdict: VERY STRONG monotonic relationship — ordinal encoding highly recommended
+
+================================================================================
+CREATING PAYMENT METHOD TIERS (Based on Train_Only churn rates)
+================================================================================
+
+Tier definitions based on Train_Only churn rates:
+   method  churn_rate  n_users
+28     41    0.253710    46561
+24     37    0.262429     2454
+26     39    0.304134     3459
+23     36    0.443939    14074
+27     40    0.449611     4882
+8      20    0.528201     1117
+25     38    0.576965    29338
+19     32    0.582836     7702
+15     29    0.628771     4011
+17     30    0.695743     2396
+22     35    0.783854     1536
+
+Payment Method Tier Distribution (All populations):
+payment_method_tier
+tier_1    589089
+tier_2    109570
+tier_3    155785
+tier_4    197283
+
+Churn Rate by Tier (Train_Only - used for tier definition):
+
+tier	churn_rate	n_users	n_churners	churn_rate_pct
+tier_1	0.253710	46561	11813	25.371019
+tier_2	0.286826	5913	1696	28.682564
+tier_3	0.445400	18956	8443	44.539987
+tier_4	0.588269	50873	29927	58.826883
+
+Churn Rate by Tier (Val_Only - validation only, NOT used for tier definition):
+tier	churn_rate	n_users	n_churners	churn_rate_pct
+tier_1	0.031794	19060	606	3.179433
+tier_2	0.047048	5335	251	4.704780
+tier_3	0.282064	12522	3532	28.206357
+tier_4	0.406732	23974	9751	40.673229
+
+================================================================================
+CREATING ORDINAL ENCODING (Based on Train_Only churn rates)
+================================================================================
+
+Payment Method Ordinal Distribution (All populations):
+payment_method_ordinal
+0    589089
+1    109570
+2    155785
+3    197283
+
+Churn Rate by Ordinal Value (Train_Only - used for ordinal definition):
+ordinal	churn_rate	n_users	churn_rate_pct
+0	0.253710	46561	25.371019
+1	0.286826	5913	28.682564
+2	0.445400	18956	44.539987
+3	0.588269	50873	58.826883
+
+Churn Rate by Ordinal Value (Val_Only - validation only):
+ordinal	churn_rate	n_users	churn_rate_pct
+0	0.031794	19060	3.179433
+1	0.047048	5335	4.704780
+2	0.282064	12522	28.206357
+3	0.406732	23974	40.673229
+
+================================================================================
+FEATURE ENGINEERING COMPLETE
+================================================================================
+✓ CREATE: is_method_41 (binary indicator for best-performing method)
+✓ CREATE: payment_method_tier (4-tier categorical: tier_1, tier_2, tier_3, tier_4)
+✓ CREATE: payment_method_ordinal (ordinal: 0=best, 3=worst)
+⚠ ALL TIERS/ORDINALS BASED ON TRAIN_ONLY CHURN RATES (no leakage)
+⚠ CAUTION: Method 32 has very high churn — grouped into tier_4
+⚠ CAUTION: Unstable methods (<1k users) grouped into tier_4 by default
+❌ DROP: Original payment_method_id_first (33 categories, captured by engineered features)
+================================================================================
+
+================================================================================
+VALIDATION
+================================================================================
+✓ All validations passed
+✓ Features ready for modeling
+
+✓ Payment method feature engineering complete

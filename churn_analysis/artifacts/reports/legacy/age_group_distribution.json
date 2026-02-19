@@ -1,0 +1,34 @@
+{
+    "age_group_distribution": [
+        {
+            "age_group": "26-35",
+            "count": 167438,
+            "percentage": 43.309054
+        },
+        {
+            "age_group": "18-25",
+            "count": 117392,
+            "percentage": 30.364293
+        },
+        {
+            "age_group": "36-45",
+            "count": 58361,
+            "percentage": 15.095496
+        },
+        {
+            "age_group": "46-55",
+            "count": 20133,
+            "percentage": 5.207547
+        },
+        {
+            "age_group": "<18",
+            "count": 17900,
+            "percentage": 4.629965
+        },
+        {
+            "age_group": "55+",
+            "count": 5388,
+            "percentage": 1.393645
+        }
+    ]
+}

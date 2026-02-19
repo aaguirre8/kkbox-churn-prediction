@@ -1,0 +1,185 @@
+{
+  "feature_name": "price_per_day_tier",
+  "feature_type": "categorical",
+  "by_population": {
+    "Shared": {
+      "type": "categorical",
+      "n_valid": 764183,
+      "n_total": 764183,
+      "sample_stability": {
+        "n_total": 764183,
+        "n_churners": 9875,
+        "n_non_churners": 754308,
+        "is_stable": true,
+        "stability_flags": {
+          "sufficient_sample": true,
+          "sufficient_events": true
+        }
+      },
+      "descriptive_stats": {
+        "n_unique": 3,
+        "top_categories": {
+          "standard_4-5": 401687,
+          "value_<4": 297324,
+          "premium_5-6": 65172,
+          "ultra_6+": 0
+        },
+        "missing_count": 0,
+        "missing_pct": 0.0
+      },
+      "association": {
+        "chi_squared": 2500.7082471455137,
+        "p_value": 0.0,
+        "cramers_v": 0.05720484683351396,
+        "strength": "weak"
+      },
+      "churn_by_category_top10": {
+        "standard_4-5": {
+          "churn_rate": 0.0149,
+          "count": 401687,
+          "churners": 5992,
+          "is_stable": true
+        },
+        "value_<4": {
+          "churn_rate": 0.0066,
+          "count": 297324,
+          "churners": 1950,
+          "is_stable": true
+        },
+        "premium_5-6": {
+          "churn_rate": 0.0297,
+          "count": 65172,
+          "churners": 1933,
+          "is_stable": true
+        },
+        "ultra_6+": {
+          "churn_rate": NaN,
+          "count": 0,
+          "churners": 0,
+          "is_stable": false
+        }
+      }
+    },
+    "Train_Only": {
+      "type": "categorical",
+      "n_valid": 111256,
+      "n_total": 111257,
+      "sample_stability": {
+        "n_total": 111256,
+        "n_churners": 47329,
+        "n_non_churners": 63927,
+        "is_stable": true,
+        "stability_flags": {
+          "sufficient_sample": true,
+          "sufficient_events": true
+        }
+      },
+      "descriptive_stats": {
+        "n_unique": 4,
+        "top_categories": {
+          "standard_4-5": 57897,
+          "value_<4": 34409,
+          "premium_5-6": 18949,
+          "ultra_6+": 1
+        },
+        "missing_count": 1,
+        "missing_pct": 0.0008988198495375572
+      },
+      "association": {
+        "chi_squared": 2409.307761387197,
+        "p_value": 0.0,
+        "cramers_v": 0.14715818373440398,
+        "strength": "moderate"
+      },
+      "churn_by_category_top10": {
+        "standard_4-5": {
+          "churn_rate": 0.4704,
+          "count": 57897,
+          "churners": 27233,
+          "is_stable": true
+        },
+        "value_<4": {
+          "churn_rate": 0.317,
+          "count": 34409,
+          "churners": 10907,
+          "is_stable": true
+        },
+        "premium_5-6": {
+          "churn_rate": 0.4849,
+          "count": 18949,
+          "churners": 9188,
+          "is_stable": true
+        },
+        "ultra_6+": {
+          "churn_rate": 1.0,
+          "count": 1,
+          "churners": 1,
+          "is_stable": false
+        }
+      }
+    },
+    "Val_Only": {
+      "type": "categorical",
+      "n_valid": 56153,
+      "n_total": 56153,
+      "sample_stability": {
+        "n_total": 56153,
+        "n_churners": 13206,
+        "n_non_churners": 42947,
+        "is_stable": true,
+        "stability_flags": {
+          "sufficient_sample": true,
+          "sufficient_events": true
+        }
+      },
+      "descriptive_stats": {
+        "n_unique": 3,
+        "top_categories": {
+          "standard_4-5": 26950,
+          "value_<4": 14936,
+          "premium_5-6": 14267,
+          "ultra_6+": 0
+        },
+        "missing_count": 0,
+        "missing_pct": 0.0
+      },
+      "association": {
+        "chi_squared": 3060.247504290088,
+        "p_value": 0.0,
+        "cramers_v": 0.23344887985174653,
+        "strength": "moderate"
+      },
+      "churn_by_category_top10": {
+        "standard_4-5": {
+          "churn_rate": 0.2779,
+          "count": 26950,
+          "churners": 7489,
+          "is_stable": true
+        },
+        "value_<4": {
+          "churn_rate": 0.0736,
+          "count": 14936,
+          "churners": 1100,
+          "is_stable": true
+        },
+        "premium_5-6": {
+          "churn_rate": 0.3236,
+          "count": 14267,
+          "churners": 4617,
+          "is_stable": true
+        },
+        "ultra_6+": {
+          "churn_rate": NaN,
+          "count": 0,
+          "churners": 0,
+          "is_stable": false
+        }
+      }
+    }
+  },
+  "population_comparison": {
+    "chi_squared": 22807.94115534191,
+    "p_value": 0.0,
+    "significant": true
+  }
+}

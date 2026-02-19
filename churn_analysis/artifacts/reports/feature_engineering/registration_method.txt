@@ -1,0 +1,40 @@
+================================================================================
+REGISTERED_VIA DATA PROCESSING
+================================================================================
+
+Registration Method Distribution Summary:
+  Total records: 1,051,727
+  Method 7 users: 498,788 (47.43%)
+  Other methods: 552,939 (52.57%)
+  Unique methods: 6
+
+================================================================================
+METHOD 7 vs OTHERS CORRELATION WITH CHURN
+================================================================================
+
+Shared (N=868,533):
+  χ²=2070.72, p=0.000e+00, V=0.0488
+  Churn (Method 7): 0.72%
+  Churn (Others): 1.81%
+  Difference: 1.09 pp
+  Verdict: WEAK signal
+
+Train_Only (N=122,303):
+  χ²=5719.78, p=0.000e+00, V=0.2163
+  Churn (Method 7): 27.46%
+  Churn (Others): 50.06%
+  Difference: 22.60 pp
+  Verdict: STRONG signal, KEEP is_method_7
+
+Val_Only (N=60,891):
+  χ²=4674.06, p=0.000e+00, V=0.2771
+  Churn (Method 7): 4.19%
+  Churn (Others): 30.42%
+  Difference: 26.22 pp
+  Verdict: STRONG signal, KEEP is_method_7
+
+================================================================================
+ALL REGISTRATION METHODS CHURN ANALYSIS (Train_Only)
+================================================================================
+
+All Methods by User Count:

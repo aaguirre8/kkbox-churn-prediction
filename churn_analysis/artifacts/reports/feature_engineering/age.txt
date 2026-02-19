@@ -1,0 +1,84 @@
+================================================================================
+AGE DATA CLEANING
+================================================================================
+
+Cleaning Summary:
+  Total records: 1,051,727
+  Valid ages [10-100]: 417,269 (39.67%)
+  Invalid/missing: 634,458 (60.33%)
+
+Breakdown of invalid ages:
+  bd == 0 (sentinel): 513,717
+  bd < 10: 194
+  bd > 100: 507
+  Originally null: 120,040
+
+================================================================================
+AGE_MISSING CORRELATION WITH CHURN
+================================================================================
+
+Shared (N=868,533):
+  χ²=702.09, p=1.051e-154, φ=0.0284
+  Churn (missing): 1.01%
+  Churn (provided): 1.67%
+  Difference: 0.65% pp
+  Verdict: KEEP age_missing
+
+Train_Only (N=122,303):
+  χ²=1500.35, p=0.000e+00, φ=0.1108
+  Churn (missing): 37.08%
+  Churn (provided): 48.04%
+  Difference: 10.95% pp
+  Verdict: KEEP age_missing
+
+Val_Only (N=60,891):
+  χ²=1158.51, p=6.353e-254, φ=0.1379
+  Churn (missing): 17.64%
+  Churn (provided): 29.31%
+  Difference: 11.66% pp
+  Verdict: KEEP age_missing
+
+================================================================================
+BD_CLEANED CORRELATION WITH CHURN (Valid Ages Only)
+================================================================================
+
+Analyzing 417,269 records with valid ages
+
+Shared (N=328,588):
+  Point-biserial: r=-0.0457, p=2.374e-151
+  Spearman:       r=-0.0530, p=3.929e-203
+  Verdict: KEEP bd_cleaned
+
+Train_Only (N=59,562):
+  Point-biserial: r=-0.0187, p=4.879e-06
+  Spearman:       r=-0.0254, p=5.945e-10
+  Verdict: WEAK signal
+
+Val_Only (N=29,119):
+  Point-biserial: r=-0.0843, p=5.006e-47
+  Spearman:       r=-0.1065, p=3.664e-74
+  Verdict: KEEP bd_cleaned
+
+================================================================================
+CREATING AGE GROUPS
+================================================================================
+
+Age group distribution:
+age_group
+10-18     19977
+18-25    129069
+26-35    179041
+36-45     62193
+46-55     21262
+55+        5715
+Name: count, dtype: int64
+
+Churn rate by age group:
+           Churn_Rate       N  Churners
+age_group                              
+10-18        0.220403   19977      4403
+18-25        0.133371  129069     17214
+26-35        0.080429  179041     14400
+36-45        0.077195   62193      4801
+46-55        0.065281   21262      1388
+55+          0.071741    5715       410

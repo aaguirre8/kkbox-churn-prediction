@@ -1,0 +1,164 @@
+{
+  "feature_name": "cancel_group",
+  "feature_type": "categorical",
+  "by_population": {
+    "Shared": {
+      "type": "categorical",
+      "n_valid": 764183,
+      "n_total": 764183,
+      "sample_stability": {
+        "n_total": 764183,
+        "n_churners": 9875,
+        "n_non_churners": 754308,
+        "is_stable": true,
+        "stability_flags": {
+          "sufficient_sample": true,
+          "sufficient_events": true
+        }
+      },
+      "descriptive_stats": {
+        "n_unique": 3,
+        "top_categories": {
+          "0_cancels": 596393,
+          "1_cancel": 136504,
+          "2+_cancels": 31286
+        },
+        "missing_count": 0,
+        "missing_pct": 0.0
+      },
+      "association": {
+        "chi_squared": 266.62394307758746,
+        "p_value": 1.2686633359834414e-58,
+        "cramers_v": 0.018678882379203614,
+        "strength": "weak"
+      },
+      "churn_by_category_top10": {
+        "0_cancels": {
+          "churn_rate": 0.014,
+          "count": 596393,
+          "churners": 8367,
+          "is_stable": true
+        },
+        "1_cancel": {
+          "churn_rate": 0.0087,
+          "count": 136504,
+          "churners": 1184,
+          "is_stable": true
+        },
+        "2+_cancels": {
+          "churn_rate": 0.0104,
+          "count": 31286,
+          "churners": 324,
+          "is_stable": true
+        }
+      }
+    },
+    "Train_Only": {
+      "type": "categorical",
+      "n_valid": 111257,
+      "n_total": 111257,
+      "sample_stability": {
+        "n_total": 111257,
+        "n_churners": 47330,
+        "n_non_churners": 63927,
+        "is_stable": true,
+        "stability_flags": {
+          "sufficient_sample": true,
+          "sufficient_events": true
+        }
+      },
+      "descriptive_stats": {
+        "n_unique": 3,
+        "top_categories": {
+          "0_cancels": 85891,
+          "1_cancel": 18963,
+          "2+_cancels": 6403
+        },
+        "missing_count": 0,
+        "missing_pct": 0.0
+      },
+      "association": {
+        "chi_squared": 1193.5824237307272,
+        "p_value": 6.55948643857142e-260,
+        "cramers_v": 0.10357681084626641,
+        "strength": "moderate"
+      },
+      "churn_by_category_top10": {
+        "0_cancels": {
+          "churn_rate": 0.4057,
+          "count": 85891,
+          "churners": 34844,
+          "is_stable": true
+        },
+        "1_cancel": {
+          "churn_rate": 0.4483,
+          "count": 18963,
+          "churners": 8501,
+          "is_stable": true
+        },
+        "2+_cancels": {
+          "churn_rate": 0.6224,
+          "count": 6403,
+          "churners": 3985,
+          "is_stable": true
+        }
+      }
+    },
+    "Val_Only": {
+      "type": "categorical",
+      "n_valid": 56153,
+      "n_total": 56153,
+      "sample_stability": {
+        "n_total": 56153,
+        "n_churners": 13206,
+        "n_non_churners": 42947,
+        "is_stable": true,
+        "stability_flags": {
+          "sufficient_sample": true,
+          "sufficient_events": true
+        }
+      },
+      "descriptive_stats": {
+        "n_unique": 3,
+        "top_categories": {
+          "0_cancels": 55544,
+          "1_cancel": 601,
+          "2+_cancels": 8
+        },
+        "missing_count": 0,
+        "missing_pct": 0.0
+      },
+      "association": {
+        "chi_squared": 141.19739692244164,
+        "p_value": 2.1846145848037526e-31,
+        "cramers_v": 0.05014491082530299,
+        "strength": "weak"
+      },
+      "churn_by_category_top10": {
+        "0_cancels": {
+          "churn_rate": 0.233,
+          "count": 55544,
+          "churners": 12941,
+          "is_stable": true
+        },
+        "1_cancel": {
+          "churn_rate": 0.4393,
+          "count": 601,
+          "churners": 264,
+          "is_stable": false
+        },
+        "2+_cancels": {
+          "churn_rate": 0.125,
+          "count": 8,
+          "churners": 1,
+          "is_stable": false
+        }
+      }
+    }
+  },
+  "population_comparison": {
+    "chi_squared": 14815.551889801343,
+    "p_value": 0.0,
+    "significant": true
+  }
+}

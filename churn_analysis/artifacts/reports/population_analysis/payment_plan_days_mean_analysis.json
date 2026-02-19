@@ -1,0 +1,158 @@
+{
+  "feature_name": "payment_plan_days_mean",
+  "feature_type": "continuous",
+  "by_population": {
+    "Shared": {
+      "type": "continuous",
+      "n_valid": 868533,
+      "n_total": 868533,
+      "sample_stability": {
+        "n_total": 868533,
+        "n_churners": 10931,
+        "n_non_churners": 857602,
+        "is_stable": true,
+        "stability_flags": {
+          "sufficient_sample": true,
+          "sufficient_events": true
+        }
+      },
+      "descriptive_stats": {
+        "mean": 30.299763091257585,
+        "median": 30.0,
+        "std": 13.385545066549998,
+        "min": 0.0,
+        "max": 450.0,
+        "q25": 28.846153846153847,
+        "q75": 30.0,
+        "missing_count": 0,
+        "missing_pct": 0.0
+      },
+      "correlation": {
+        "point_biserial_r": 0.01830078940263229,
+        "point_biserial_p": 3.1089400889079583e-65,
+        "spearman_r": 0.010950133874807144,
+        "spearman_p": 1.877760113257446e-24,
+        "strength_linear": "weak",
+        "strength_monotonic": "weak"
+      },
+      "by_churn": {
+        "churners_mean": 32.469557468190416,
+        "non_churners_mean": 30.272106879711608,
+        "difference": 2.1974505884788087
+      },
+      "distribution_tests": {
+        "ks_statistic": 0.05388349596577002,
+        "ks_p_value": 1.1211076553083226e-27,
+        "t_statistic": 17.05827943219571,
+        "t_p_value": 3.108940088919875e-65
+      }
+    },
+    "Train_Only": {
+      "type": "continuous",
+      "n_valid": 122303,
+      "n_total": 122303,
+      "sample_stability": {
+        "n_total": 122303,
+        "n_churners": 51879,
+        "n_non_churners": 70424,
+        "is_stable": true,
+        "stability_flags": {
+          "sufficient_sample": true,
+          "sufficient_events": true
+        }
+      },
+      "descriptive_stats": {
+        "mean": 57.93891588777372,
+        "median": 30.0,
+        "std": 82.78412988899788,
+        "min": 0.0,
+        "max": 450.0,
+        "q25": 28.96,
+        "q75": 30.0,
+        "missing_count": 0,
+        "missing_pct": 0.0
+      },
+      "correlation": {
+        "point_biserial_r": 0.10816216254510501,
+        "point_biserial_p": 6.25989285e-315,
+        "spearman_r": 0.06963294151012765,
+        "spearman_p": 2.7023930553310697e-131,
+        "strength_linear": "moderate",
+        "strength_monotonic": "weak"
+      },
+      "by_churn": {
+        "churners_mean": 68.37133968319814,
+        "non_churners_mean": 50.25369900030886,
+        "difference": 18.11764068288928
+      },
+      "distribution_tests": {
+        "ks_statistic": 0.10590153492613208,
+        "ks_p_value": 3.464856910559953e-292,
+        "t_statistic": 38.04922016482282,
+        "t_p_value": 0.0
+      }
+    },
+    "Val_Only": {
+      "type": "continuous",
+      "n_valid": 60891,
+      "n_total": 60891,
+      "sample_stability": {
+        "n_total": 60891,
+        "n_churners": 14140,
+        "n_non_churners": 46751,
+        "is_stable": true,
+        "stability_flags": {
+          "sufficient_sample": true,
+          "sufficient_events": true
+        }
+      },
+      "descriptive_stats": {
+        "mean": 32.703281468603926,
+        "median": 30.0,
+        "std": 26.80577195989023,
+        "min": 1.0,
+        "max": 450.0,
+        "q25": 30.0,
+        "q75": 30.0,
+        "missing_count": 0,
+        "missing_pct": 0.0
+      },
+      "correlation": {
+        "point_biserial_r": 0.17847257253732182,
+        "point_biserial_p": 0.0,
+        "spearman_r": 0.18578699833330276,
+        "spearman_p": 0.0,
+        "strength_linear": "moderate",
+        "strength_monotonic": "moderate"
+      },
+      "by_churn": {
+        "churners_mean": 41.402234458139695,
+        "non_churners_mean": 30.07225335643444,
+        "difference": 11.329981101705254
+      },
+      "distribution_tests": {
+        "ks_statistic": 0.07040685194973628,
+        "ks_p_value": 3.070601325731189e-47,
+        "t_statistic": 44.75794426435231,
+        "t_p_value": 0.0
+      }
+    }
+  },
+  "population_comparison": {
+    "Shared_vs_Train_Only": {
+      "ks_statistic": 0.19001315341797642,
+      "p_value": 0.0,
+      "significant": true
+    },
+    "Shared_vs_Val_Only": {
+      "ks_statistic": 0.3412897585296146,
+      "p_value": 0.0,
+      "significant": true
+    },
+    "Train_Only_vs_Val_Only": {
+      "ks_statistic": 0.2679997223416405,
+      "p_value": 0.0,
+      "significant": true
+    }
+  }
+}

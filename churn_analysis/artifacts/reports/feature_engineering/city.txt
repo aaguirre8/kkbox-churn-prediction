@@ -1,0 +1,40 @@
+================================================================================
+CITY DATA PROCESSING
+================================================================================
+
+City Distribution Summary:
+  Total records: 1,051,727
+  City 1 users: 480,701 (45.71%)
+  Other cities: 571,026 (54.29%)
+  Unique cities: 21
+
+================================================================================
+CITY 1 vs OTHERS CORRELATION WITH CHURN
+================================================================================
+
+Shared (N=868,533):
+  χ²=450.73, p=5.006e-100, V=0.0228
+  Churn (City 1): 0.99%
+  Churn (Others): 1.50%
+  Difference: 0.51 pp
+  Verdict: WEAK signal
+
+Train_Only (N=122,303):
+  χ²=1221.28, p=1.449e-267, V=0.0999
+  Churn (City 1): 36.37%
+  Churn (Others): 46.46%
+  Difference: 10.08 pp
+  Verdict: KEEP is_city_1
+
+Val_Only (N=60,891):
+  χ²=598.35, p=3.833e-132, V=0.0991
+  Churn (City 1): 18.43%
+  Churn (Others): 26.88%
+  Difference: 8.45 pp
+  Verdict: KEEP is_city_1
+
+================================================================================
+TOP 10 CITIES CHURN ANALYSIS (Train_Only)
+================================================================================
+
+Top 10 Cities by User Count:
